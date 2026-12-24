@@ -1,0 +1,51 @@
+Rainy day? Power's out? Nothing on TV? [b]Open the box![/b]
+Introducing [b]Game Room[/b], six board games on one cartridge for your [b]SpiffBoy[/b]!
+Sink a fleet! Checkmate a king! Conquer a county! Outrun the law!
+No pieces to lose. No board to flip. [i]Well, almost.[/i]
+Get yours today! [i]SpiffBoy sold separately.[/i]
+
+Six games, five levels of opponent, and a seat for a friend.
+
+[b]Fleet Strike[/b]
+Hide your ships, call your shots, and listen for the boom.
+
+[b]Line Up Four[/b]
+Four in a row wins. So simple. So cruel.
+
+[b]Chess[/b]
+The classic, the clock, Chess 960, problems to crack, and lessons for the brave beginner.
+
+[b]Checkers[/b]
+Jump, jump again, and get yourself crowned.
+
+[b]Conquest[/b]
+Knox County is on the table. Roll the dice and take it, town by town.
+
+[b]Fugitive[/b]
+One runs, three cars follow. Seen every third turn, gone the next.
+
+[b]Bring a friend![/b]
+Take on the console, pass it across the table, or plug in the link cable. Secret codes keep curious eyes off your fleet.
+
+Q: What do I need to play?
+A: A SpiffBoy. Game Room is a cartridge for it.
+
+Q: Where do I find the cartridge?
+A: Out there, wherever SpiffBoy cartridges like to hide.
+
+Q: Does it work in multiplayer?
+A: Yes, and two players can meet over the link cable.
+
+Q: Is it translated?
+A: Into every language the game supports.
+
+Q: Is it safe to add or remove mid-save?
+A: Yes. If you remove it, you will lose the cartridge and its save.
+
+Feel free to share your feedback, bug reports and ideas in the comment section, I read everything.
+
+Game Room © 2026 Ohhoop. All rights reserved. Made with the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Requires: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

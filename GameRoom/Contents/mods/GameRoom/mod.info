@@ -1,0 +1,8 @@
+id=GameRoom
+name=Game Room
+description=A SpiffBoy cartridge: six board games in one box, against the console, with a friend beside you or over the link cable.
+modversion=0.1.0
+require=\SpiffBoy
+poster=poster.png
+icon=poster.png
+versionMin=42.0

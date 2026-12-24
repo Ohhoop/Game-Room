@@ -1,0 +1,5 @@
+version=1
+title=Game Room - A SpiffBoy Game
+description=A SpiffBoy cartridge: six board games in one box, against the console, with a friend beside you or over the link cable.
+tags=Build 42;Items;Multiplayer;Silly/Fun
+visibility=public
