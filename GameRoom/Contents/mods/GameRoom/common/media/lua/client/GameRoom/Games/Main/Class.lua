@@ -31,7 +31,10 @@ a.GAME_CHESS=3
 a.GAME_CHECKERS=4
 a.GAME_CONQUEST=5
 a.GAME_FUGITIVE=6
-a.GAME_TITLES={"FleetStrike","LineUpFour","Chess","Checkers","Conquest","Fugitive"}
+a.GAME_CROKINOLE=7
+a.GAME_POKER=8
+a.GAME_CRIBBAGE=9
+a.GAME_TITLES={"FleetStrike","LineUpFour","Chess","Checkers","Conquest","Fugitive","Crokinole","Poker","Cribbage"}
 a.GAME_COUNT=#a.GAME_TITLES
 
 a.SEAT_HUMAN="human"

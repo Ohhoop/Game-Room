@@ -2,6 +2,7 @@
 require"GameRoom/Games/Main/Class"
 require"GameRoom/Games/Main/Music"
 require"GameRoom/Games/Main/Link"
+require"GameRoom/Games/Main/Rules/Poker"
 require"GameRoom/Games/Main/Data/Problems"
 require"GameRoom/Games/Main/Data/Lessons"
 require"GameRoom/Games/Main/Screens/Common"
@@ -11,10 +12,11 @@ require"GameRoom/Games/Main/Screens/HowTo"
 
 local b=GameRoom.Main
 local c=b.Music
-local g=b.Link
-local h=b.Common
+local h=b.Link
+local i=b.Common
 local d=b.RoomDraw
-local j=b.HowTo
+local k=b.HowTo
+local g=b.Poker
 
 local a=b.class()
 b.Room=a
@@ -29,6 +31,7 @@ a.PHASE_MODES=d.PHASE_MODES
 a.PHASE_CODES=d.PHASE_CODES
 a.PHASE_LEVEL=d.PHASE_LEVEL
 a.PHASE_SIDE=d.PHASE_SIDE
+a.PHASE_PLAYERS=d.PHASE_PLAYERS
 a.PHASE_WAITING=d.PHASE_WAITING
 a.PHASE_HOWTO="howto"
 
@@ -36,17 +39,18 @@ a.LEARN_LESSONS=1
 a.LEARN_PRACTICE=2
 a.CODES_YES=1
 
-local o={b.MODE_CONSOLE,b.MODE_TWO,b.MODE_LINK}
-local p={b.MODE_CONSOLE,b.MODE_TWO,b.MODE_LINK,d.ENTRY_HOWTO}
-local q=2
+local p={b.MODE_CONSOLE,b.MODE_TWO,b.MODE_LINK}
+local q={b.MODE_CONSOLE,b.MODE_TWO,b.MODE_LINK,d.ENTRY_HOWTO}
+local r=2
+local s={[b.GAME_FLEET]=true,[b.GAME_FUGITIVE]=true,[b.GAME_POKER]=true,[b.GAME_CRIBBAGE]=true}
 
-local r=30
-local k=90
-local s=12
-local i=4
-local l=4
-local t=0.35
-local u={
+local t=30
+local l=90
+local u=12
+local j=4
+local m=4
+local v=0.35
+local w={
 [a.PHASE_STACK]="tickStack",
 [a.PHASE_VARIANTS]="tickVariants",
 [a.PHASE_CLOCK]="tickClock",
@@ -57,6 +61,7 @@ local u={
 [a.PHASE_CODES]="tickCodes",
 [a.PHASE_LEVEL]="tickLevel",
 [a.PHASE_SIDE]="tickSide",
+[a.PHASE_PLAYERS]="tickPlayers",
 [a.PHASE_HOWTO]="tickHowTo",
 }
 
@@ -72,6 +77,8 @@ self.minutes=3
 self.problem=1
 self.level=game.lastLevel
 self.side=1
+self.players=g.MOST_PLAYERS
+self.mode=b.MODE_CONSOLE
 self.codes=false
 self.howTo=nil
 self.noticeTicks=0
@@ -82,7 +89,7 @@ self.slides={}
 for e=1,b.GAME_COUNT do
 self.slides[e]=0
 end
-self.slides[selected]=l
+self.slides[selected]=m
 self:keepInView()
 self.demo=b.Demo.new(game,selected)
 return self
@@ -93,11 +100,11 @@ return c.THEME_ROOM
 end
 
 function a:keepInView()
-local e=math.max(1,b.GAME_COUNT-i+1)
+local e=math.max(1,b.GAME_COUNT-j+1)
 if self.selected<self.first then
 self.first=self.selected
-elseif self.selected>self.first+i-1 then
-self.first=self.selected-i+1
+elseif self.selected>self.first+j-1 then
+self.first=self.selected-j+1
 end
 self.first=SpiffBoy.clamp(self.first,1,e)
 end
@@ -114,15 +121,15 @@ self.game.sequencer:effect(c.OPEN)
 end
 
 function a:refuse()
-self.shakeTicks=s
+self.shakeTicks=u
 self.game.sequencer:effect(c.REFUSE)
 end
 
 function a:modes()
-if j.has(self.selected)then
-return p
+if k.has(self.selected)then
+return q
 end
-return o
+return p
 end
 
 function a:listSize()
@@ -139,7 +146,20 @@ return#self:modes()
 end
 
 function a:hasSecrets()
-return self.selected==b.GAME_FLEET or self.selected==b.GAME_FUGITIVE
+return s[self.selected]==true
+end
+
+function a:hasPlayers()
+return self.selected==b.GAME_POKER
+end
+
+function a:fillSeats(seats,kind)
+if self:hasPlayers()then
+while#seats<self.players do
+seats[#seats+1]=kind
+end
+end
+return seats
 end
 
 function a:hasSides()
@@ -182,14 +202,14 @@ end
 
 function a:startConsole()
 local e={b.SEAT_HUMAN,b.SEAT_CONSOLE}
-if self.side==2 then
+if self:hasSides()and self.side==2 then
 e={b.SEAT_CONSOLE,b.SEAT_HUMAN}
 end
-self:start(b.MODE_CONSOLE,e,self:drawStart())
+self:start(b.MODE_CONSOLE,self:fillSeats(e,b.SEAT_CONSOLE),self:drawStart())
 end
 
 function a:startTwo()
-self:start(b.MODE_TWO,{b.SEAT_HUMAN,b.SEAT_HUMAN},self:drawStart())
+self:start(b.MODE_TWO,self:fillSeats({b.SEAT_HUMAN,b.SEAT_HUMAN},b.SEAT_HUMAN),self:drawStart())
 end
 
 function a:startLinked(start)
@@ -197,7 +217,7 @@ local e={b.SEAT_HUMAN,b.SEAT_REMOTE}
 if not self.game.port:leads()then
 e={b.SEAT_REMOTE,b.SEAT_HUMAN}
 end
-self:start(b.MODE_LINK,e,start)
+self:start(b.MODE_LINK,self:fillSeats(e,b.SEAT_CONSOLE),start)
 end
 
 function a:tickStack(input)
@@ -209,7 +229,7 @@ elseif e.down then
 f=1
 end
 if f~=0 then
-self.selected=h.wrap(self.selected,f,b.GAME_COUNT)
+self.selected=i.wrap(self.selected,f,b.GAME_COUNT)
 self:keepInView()
 self.demo:select(self.selected)
 self.game.sequencer:effect(c.MOVE)
@@ -226,20 +246,20 @@ end
 
 function a:tickList(input)
 local f=input.pressed
-local m=self:listSize()
+local n=self:listSize()
 local e=self.list
 if f.up then
-e.selection=h.wrap(e.selection,-1,m)
+e.selection=i.wrap(e.selection,-1,n)
 self.game.sequencer:effect(c.MOVE)
 elseif f.down then
-e.selection=h.wrap(e.selection,1,m)
+e.selection=i.wrap(e.selection,1,n)
 self.game.sequencer:effect(c.MOVE)
 end
-local n=d.LIST_VISIBLE
+local o=d.LIST_VISIBLE
 if e.selection<e.first then
 e.first=e.selection
-elseif e.selection>e.first+n-1 then
-e.first=e.selection-n+1
+elseif e.selection>e.first+o-1 then
+e.first=e.selection-o+1
 end
 return f.a
 end
@@ -291,7 +311,7 @@ end
 
 function a:tickProblems(input)
 local e=input.pressed
-local m=#b.Problems
+local n=#b.Problems
 local f=0
 if e.left then
 f=-1
@@ -303,7 +323,7 @@ elseif e.down then
 f=d.PROBLEM_COLUMNS
 end
 if f~=0 then
-self.problem=SpiffBoy.clamp(self.problem+f,1,m)
+self.problem=SpiffBoy.clamp(self.problem+f,1,n)
 self.game.sequencer:effect(c.MOVE)
 end
 if e.b then
@@ -343,6 +363,50 @@ self.game:openLesson(self.list.selection)
 end
 end
 
+function a:waitForCable()
+if self.game.port:connected()then
+self.phase=a.PHASE_WAITING
+self.ticks=0
+self.game.sequencer:effect(c.PICK)
+else
+self.phase=a.PHASE_MODES
+self.noticeTicks=l
+self:refuse()
+end
+end
+
+function a:askPlayers(mode)
+self.mode=mode
+self.phase=a.PHASE_PLAYERS
+end
+
+function a:tickPlayers(input)
+local e=input.pressed
+if e.left or e.right then
+local f=1
+if e.left then
+f=-1
+end
+self.players=SpiffBoy.clamp(self.players+f,g.LEAST_PLAYERS,g.MOST_PLAYERS)
+self.game.sequencer:effect(c.MOVE)
+end
+if e.b then
+if self.mode==b.MODE_CONSOLE then
+self:back(a.PHASE_LEVEL)
+else
+self:back(a.PHASE_MODES)
+end
+elseif e.a and self.mode==b.MODE_LINK then
+self:waitForCable()
+elseif e.a and self.mode==b.MODE_TWO then
+self.game.sequencer:effect(c.PICK)
+self:open(a.PHASE_CODES)
+elseif e.a then
+self.game.sequencer:effect(c.PICK)
+self:startConsole()
+end
+end
+
 function a:tickModes(input)
 if input.pressed.b then
 if self.selected==b.GAME_CHESS then
@@ -361,22 +425,22 @@ self.phase=a.PHASE_LEVEL
 self.game.sequencer:effect(c.PICK)
 elseif e==b.MODE_TWO then
 self.game.sequencer:effect(c.PICK)
-if self:hasSecrets()then
+if self:hasPlayers()then
+self:askPlayers(e)
+elseif self:hasSecrets()then
 self:open(a.PHASE_CODES)
 else
 self:startTwo()
 end
 elseif e==d.ENTRY_HOWTO then
 self.game.sequencer:effect(c.PICK)
-self.howTo=j.new(self.game,self.selected)
+self.howTo=k.new(self.game,self.selected)
 self.phase=a.PHASE_HOWTO
-elseif self.game.port:connected()then
-self.phase=a.PHASE_WAITING
-self.ticks=0
+elseif self:hasPlayers()and self.game.port:connected()then
 self.game.sequencer:effect(c.PICK)
+self:askPlayers(e)
 else
-self.noticeTicks=k
-self:refuse()
+self:waitForCable()
 end
 end
 
@@ -390,7 +454,7 @@ end
 function a:tickCodes(input)
 if input.pressed.b then
 self:open(a.PHASE_MODES)
-self.list.selection=q
+self.list.selection=r
 self.game.sequencer:effect(c.BACK)
 return
 end
@@ -425,6 +489,8 @@ elseif e.a then
 self.game.sequencer:effect(c.PICK)
 if self:hasSides()then
 self.phase=a.PHASE_SIDE
+elseif self:hasPlayers()then
+self:askPlayers(b.MODE_CONSOLE)
 else
 self:startConsole()
 end
@@ -446,38 +512,44 @@ end
 end
 
 function a:tickWaiting(input)
-local e=self.game.port
-if not e:connected()then
+local f=self.game.port
+if not f:connected()then
 self.phase=a.PHASE_MODES
-self.noticeTicks=k
+self.noticeTicks=l
 return
 end
 if input.pressed.b then
-e:sendSignal(g.BYE)
+f:sendSignal(h.BYE)
 self:back(a.PHASE_MODES)
 return
 end
-if self.ticks%r==1 then
-e:sendHello(self.selected,self.variant,self.minutes)
+if self.ticks%t==1 then
+f:sendHello(self.selected,self.variant,self.minutes)
 end
-local f=e:receive()
-while f do
-local m=f.game==self.selected and f.variant==self.variant
-if f.kind==g.HELLO and m and f.minutes==self.minutes and e:leads()then
-local n=self:cableStart()
-e:sendStart(self.selected,self.variant,n)
-self:startLinked(self:drawnOrNil(n))
+local e=f:receive()
+while e do
+local n=e.game==self.selected and e.variant==self.variant
+if e.kind==h.HELLO and n and e.minutes==self.minutes and f:leads()then
+local o=self:cableStart()
+f:sendStart(self.selected,self.variant,o)
+self:startLinked(self:drawnOrNil(o))
 return
 end
-if f.kind==g.START and m and not e:leads()then
-self:startLinked(self:drawnOrNil(f.start))
+if e.kind==h.START and n and not f:leads()then
+if self:hasPlayers()then
+self.players=SpiffBoy.clamp(e.start,g.LEAST_PLAYERS,g.MOST_PLAYERS)
+end
+self:startLinked(self:drawnOrNil(e.start))
 return
 end
-f=e:receive()
+e=f:receive()
 end
 end
 
 function a:cableStart()
+if self:hasPlayers()then
+return self.players
+end
 if self.selected==b.GAME_CHESS and self.variant==b.VARIANT_960 then
 return self:drawStart()
 end
@@ -503,9 +575,9 @@ function a:tickSlides()
 for e=1,b.GAME_COUNT do
 local f=0
 if e==self.selected then
-f=l
+f=m
 end
-self.slides[e]=self.slides[e]+(f-self.slides[e])*t
+self.slides[e]=self.slides[e]+(f-self.slides[e])*v
 end
 end
 
@@ -525,7 +597,7 @@ self:tickWaiting(input)
 return
 end
 self:drain()
-self[u[self.phase]](self,input)
+self[w[self.phase]](self,input)
 end
 
 function a:draw(screen)

@@ -4,6 +4,7 @@ require"GameRoom/Games/Main/Screens/Common"
 require"GameRoom/Games/Main/Data/Problems"
 require"GameRoom/Games/Main/Data/Lessons"
 require"GameRoom/Games/Main/Screens/FugitiveDraw"
+require"GameRoom/Games/Main/Rules/Poker"
 
 local c=GameRoom.Main
 local h=c.Common
@@ -25,6 +26,7 @@ b.PHASE_MODES="modes"
 b.PHASE_CODES="codes"
 b.PHASE_LEVEL="level"
 b.PHASE_SIDE="side"
+b.PHASE_PLAYERS="players"
 b.PHASE_WAITING="waiting"
 b.ENTRY_HOWTO="howto"
 
@@ -84,17 +86,18 @@ gridStep=19,
 gridRow=15,
 clockTop=44,
 }
-local v=0
-local w=1
-local s=2
-local x={
+local x=c.Poker.LEAST_PLAYERS.."-"..c.Poker.MOST_PLAYERS
+local s=0
+local t=1
+local u=2
+local y={
 [c.MODE_CONSOLE]="VsConsole",
 [c.MODE_TWO]="TwoPlayers",
 [c.MODE_LINK]="LinkCable",
 [b.ENTRY_HOWTO]="HowToPlay",
 }
 
-local function y(room,screen)
+local function z(room,screen)
 local i=0
 for k,j in ipairs(e.letters)do
 if j==0 then
@@ -117,7 +120,7 @@ end
 end
 end
 
-local function z(room,screen)
+local function A(room,screen)
 local j=room.game.art
 local l=math.min(c.GAME_COUNT,room.first+f.visible-1)
 for i=room.first,l do
@@ -144,28 +147,28 @@ end
 end
 end
 
-local function A(room)
+local function B(room)
 if room.shakeTicks>0 then
 return((math.floor(room.shakeTicks/2)%2)*2-1)*2
 end
 return 0
 end
 
-local function B(room,screen)
+local function C(room,screen)
 local i=room.openTicks/a.openTicks
 local j=a.left-math.floor(a.openFrom*(1-i)*(1-i))
 screen:layers(room.game.art.open_box,0,a.width,a.height,j,a.top)
 end
 
 local function l(room,screen,title)
-local i=a.left+A(room)
+local i=a.left+B(room)
 screen:layers(room.game.art.open_box,0,a.width,a.height,i,a.top)
 local j=i+math.floor(a.inner/2)
 h.textCentre(screen,title,j,a.top+a.titleTop,g(1))
 return j
 end
 
-local function o(room)
+local function p(room)
 if room.phase==b.PHASE_MODES and room.noticeTicks>0 then
 return d("NoCable")
 end
@@ -184,22 +187,22 @@ end
 local function j(room,screen,centre,labels,done)
 local m=room.game.art
 local i=room.list
-local t=math.min(#labels,i.first+b.LIST_VISIBLE-1)
-for n=i.first,t do
+local v=math.min(#labels,i.first+b.LIST_VISIBLE-1)
+for n=i.first,v do
 local k=a.top+a.linesTop+(n-i.first)*a.lineStep
-local p=labels[n]
-local q=screen:textWidth(p)
+local o=labels[n]
+local q=screen:textWidth(o)
 local r=centre-math.floor(q/2)
 if n==i.selection then
-h.textCentre(screen,p,centre,k,g(1))
+h.textCentre(screen,o,centre,k,g(1))
 screen:rect(r,k+a.underline,q,1,g(1))
-local u=r-a.pipCell
-if u>=centre-math.floor(a.inner/2)+a.markerLeft then
-local C=math.floor(room.ticks/a.bobTicks)%2
-screen:layers(m.pips,s*a.pipCell,a.pipCell,a.pipHeight,u,k-C)
+local w=r-a.pipCell
+if w>=centre-math.floor(a.inner/2)+a.markerLeft then
+local D=math.floor(room.ticks/a.bobTicks)%2
+screen:layers(m.pips,u*a.pipCell,a.pipCell,a.pipHeight,w,k-D)
 end
 else
-h.textCentre(screen,p,centre,k,g(2))
+h.textCentre(screen,o,centre,k,g(2))
 end
 if done and done[n]then
 screen:sprite(m.check,r+q+2,k+4,nil,nil,nil,1)
@@ -209,101 +212,104 @@ local k=centre+math.floor(a.inner/2)-a.scrollRight
 if i.first>1 then
 screen:sprite(m.arrow_up,k,a.top+a.linesTop-4,nil,nil,nil,2)
 end
-if t<#labels then
+if v<#labels then
 screen:sprite(m.arrow_down,k,a.top+a.height-10,nil,nil,nil,2)
 end
 end
 
-local function p(room,screen,centre)
+local function k(room,screen,centre)
 local i=room.game.art
-local k=math.floor(room.ticks/a.bobTicks)%2
-local m=math.floor(a.inner/2)
-screen:sprite(i.arrow_left,centre-m+8-k,a.top+a.arrowTop,nil,nil,nil,1)
-screen:sprite(i.arrow_right,centre+m-11+k,a.top+a.arrowTop,nil,nil,nil,1)
+local m=math.floor(room.ticks/a.bobTicks)%2
+local n=math.floor(a.inner/2)
+screen:sprite(i.arrow_left,centre-n+8-m,a.top+a.arrowTop,nil,nil,nil,1)
+screen:sprite(i.arrow_right,centre+n-11+m,a.top+a.arrowTop,nil,nil,nil,1)
 end
 
 local function r(room,screen)
-local k=l(room,screen,o(room))
+local m=l(room,screen,p(room))
 local i={}
-for m,n in ipairs(c.VARIANT_KEYS)do
-i[m]=d(n)
+for n,o in ipairs(c.VARIANT_KEYS)do
+i[n]=d(o)
 end
-j(room,screen,k,i,nil)
-end
-
-local function t(room,screen)
-local i=l(room,screen,o(room))
-local k=c.BLITZ_MINUTES[room.minutes]..":00"
-h.textCentre(screen,k,i,a.top+a.clockTop,g(1))
-p(room,screen,i)
+j(room,screen,m,i,nil)
 end
 
-local function u(room,screen)
+local function v(room,screen)
+local i=l(room,screen,p(room))
+local m=c.BLITZ_MINUTES[room.minutes]..":00"
+h.textCentre(screen,m,i,a.top+a.clockTop,g(1))
+k(room,screen,i)
+end
+
+local function w(room,screen)
 local q=c.Problems[room.problem]
-local C=l(room,screen,d("MateIn",q.mate))
-local D=C-math.floor(a.inner/2)
-local E=room.game.art
-local F=room.game:solvedList("problems")
+local D=l(room,screen,d("MateIn",q.mate))
+local E=D-math.floor(a.inner/2)
+local F=room.game.art
+local G=room.game:solvedList("problems")
 for i=1,#c.Problems do
-local G=(i-1)%b.PROBLEM_COLUMNS
-local H=math.floor((i-1)/b.PROBLEM_COLUMNS)
-local k=D+a.gridLeft+G*a.gridStep
-local m=a.top+a.gridTop+H*a.gridRow
-local n=1
+local H=(i-1)%b.PROBLEM_COLUMNS
+local I=math.floor((i-1)/b.PROBLEM_COLUMNS)
+local m=E+a.gridLeft+H*a.gridStep
+local n=a.top+a.gridTop+I*a.gridRow
+local o=1
 if i==room.problem then
-screen:rect(k-1,m,a.gridStep-2,a.gridRow-1,g(1))
-n=4
+screen:rect(m-1,n,a.gridStep-2,a.gridRow-1,g(1))
+o=4
 end
-h.text(screen,tostring(i),k,m,g(n))
-if F[i]then
-screen:sprite(E.check,k+a.gridStep-10,m+4,nil,nil,nil,n)
+h.text(screen,tostring(i),m,n,g(o))
+if G[i]then
+screen:sprite(F.check,m+a.gridStep-10,n+4,nil,nil,nil,o)
 end
 end
-end
-
-local function C(room,screen,centre)
-j(room,screen,centre,{d("Lessons"),d("Practice")},nil)
 end
 
 local function D(room,screen,centre)
-local i={}
-for k,m in ipairs(c.Lessons)do
-i[k]=d(m.title)
-end
-j(room,screen,centre,i,room.game:solvedList("lessons"))
+j(room,screen,centre,{d("Lessons"),d("Practice")},nil)
 end
 
 local function E(room,screen,centre)
 local i={}
-for k,m in ipairs(room:modes())do
-i[k]=d(x[m])
+for m,n in ipairs(c.Lessons)do
+i[m]=d(n.title)
+end
+j(room,screen,centre,i,room.game:solvedList("lessons"))
+end
+
+local function F(room,screen,centre)
+local i={}
+for m,n in ipairs(room:modes())do
+i[m]=d(y[n])
+if n==c.MODE_TWO and room:hasPlayers()then
+i[m]=d("PlayerCount",x)
+end
 end
 j(room,screen,centre,i,nil)
 end
 
-local function F(room,screen,centre)
+local function G(room,screen,centre)
 j(room,screen,centre,{d("Yes"),d("No")},nil)
 end
 
-local function G(room,screen,centre)
+local function H(room,screen,centre)
 h.textCentre(screen,d("Level",room.level),centre,a.top+a.textTop,g(1))
-local n=room.game.art.pips
+local o=room.game.art.pips
 local q=centre-math.floor((c.LEVELS*a.pipStep)/2)
 for i=1,c.LEVELS do
-local k=w
+local m=t
 if i<=room.level then
-k=v
+m=s
 end
-local m=0
+local n=0
 if i==room.level then
-m=math.floor(room.ticks/a.bobTicks)%2
+n=math.floor(room.ticks/a.bobTicks)%2
 end
-screen:layers(n,k*a.pipCell,a.pipCell,a.pipHeight,q+(i-1)*a.pipStep,a.top+a.pipsTop-m)
+screen:layers(o,m*a.pipCell,a.pipCell,a.pipHeight,q+(i-1)*a.pipStep,a.top+a.pipsTop-n)
 end
-p(room,screen,centre)
+k(room,screen,centre)
 end
 
-local function H(room)
+local function I(room)
 if room.selected==c.GAME_FUGITIVE then
 if room.side==2 then
 return d("Police")
@@ -316,75 +322,90 @@ end
 return d("PlayAs",d("White"))
 end
 
-local function I(room,screen,centre)
-h.textCentre(screen,H(room),centre,a.top+a.textTop,g(1))
-local k=room.game.art
-local m=a.top+a.kingsTop
+local function J(room,screen,centre)
+h.textCentre(screen,I(room),centre,a.top+a.textTop,g(1))
+local m=room.game.art
+local n=a.top+a.kingsTop
 for i=1,2 do
-local n=centre-a.kingGap/2-6+(i-1)*a.kingGap
+local o=centre-a.kingGap/2-6+(i-1)*a.kingGap
 if room.selected==c.GAME_CHESS then
 local q={1,4}
 if i==2 then
 q={1,2,4}
 end
-screen:layers(k.chess_pieces,(i-1)*6*12,12,12,n,m,q)
+screen:layers(m.chess_pieces,(i-1)*6*12,12,12,o,n,q)
 elseif room.selected==c.GAME_FUGITIVE then
 local q=c.FugitiveDraw.RUNNER
 if i==2 then
 q=c.FugitiveDraw.CAR
 end
-c.FugitiveDraw.pawn(screen,k,q,n+6,m+6)
+c.FugitiveDraw.pawn(screen,m,q,o+6,n+6)
 else
 local q={1,4}
 if i==2 then
 q={1,2,4}
 end
-screen:layers(k.draughts_pieces,((i-1)*5+1)*9,9,9,n+2,m+2,q)
+screen:layers(m.draughts_pieces,((i-1)*5+1)*9,9,9,o+2,n+2,q)
 end
 if i==room.side then
-screen:sprite(k.cursor_15,n-2,m-2,nil,nil,nil,1)
+screen:sprite(m.cursor_15,o-2,n-2,nil,nil,nil,1)
 end
 end
-p(room,screen,centre)
+k(room,screen,centre)
 end
 
-local function k(room,screen,centre)
+local function o(room,screen,centre)
+h.textCentre(screen,d("PlayerCount",room.players),centre,a.top+a.textTop,g(1))
+local i=c.Poker.MOST_PLAYERS
+local q=centre-math.floor(i*a.pipStep/2)
+for m=1,i do
+local n=t
+if m<=room.players then
+n=s
+end
+screen:layers(room.game.art.pips,n*a.pipCell,a.pipCell,a.pipHeight,q+(m-1)*a.pipStep,a.top+a.pipsTop)
+end
+k(room,screen,centre)
+end
+
+local function m(room,screen,centre)
 local i=screen:wrapText(d("Waiting"),a.inner-12)
-for m,n in ipairs(i)do
-h.textCentre(screen,n,centre,a.top+a.textTop+(m-1)*screen:lineHeight(),g(1))
+for n,q in ipairs(i)do
+h.textCentre(screen,q,centre,a.top+a.textTop+(n-1)*screen:lineHeight(),g(1))
 end
-local m=math.floor(math.abs(math.sin(room.ticks/6))*6)
-screen:layers(room.game.art.pips,s*a.pipCell,a.pipCell,a.pipHeight,
-centre-math.floor(a.pipCell/2),a.top+a.waitPawnTop-m)
+local n=math.floor(math.abs(math.sin(room.ticks/6))*6)
+screen:layers(room.game.art.pips,u*a.pipCell,a.pipCell,a.pipHeight,
+centre-math.floor(a.pipCell/2),a.top+a.waitPawnTop-n)
 end
 
-local m={
-[b.PHASE_LEARN]=C,
-[b.PHASE_LESSONS]=D,
-[b.PHASE_MODES]=E,
-[b.PHASE_CODES]=F,
-[b.PHASE_LEVEL]=G,
-[b.PHASE_SIDE]=I,
-[b.PHASE_WAITING]=k,
+local n={
+[b.PHASE_LEARN]=D,
+[b.PHASE_LESSONS]=E,
+[b.PHASE_MODES]=F,
+[b.PHASE_CODES]=G,
+[b.PHASE_LEVEL]=H,
+[b.PHASE_SIDE]=J,
+[b.PHASE_PLAYERS]=o,
+[b.PHASE_WAITING]=m,
 }
 
 function b.draw(room,screen)
 screen:layers(room.game.art.table,0,screen.width,screen.height,0,0)
-y(room,screen)
+z(room,screen)
 room.demo:draw(screen)
 local i=room.phase
 if i==b.PHASE_STACK then
-z(room,screen)
+A(room,screen)
 elseif room.openTicks<a.openTicks then
-B(room,screen)
+C(room,screen)
 elseif i==b.PHASE_VARIANTS then
 r(room,screen)
 elseif i==b.PHASE_CLOCK then
-t(room,screen)
+v(room,screen)
 elseif i==b.PHASE_PROBLEMS then
-u(room,screen)
+w(room,screen)
 else
-local n=l(room,screen,o(room))
-m[i](room,screen,n)
+local q=l(room,screen,p(room))
+n[i](room,screen,q)
 end
 end

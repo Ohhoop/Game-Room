@@ -15,6 +15,9 @@ a.THEME_FOUR="four"
 a.THEME_FLEET="fleet"
 a.THEME_CONQUEST="conquest"
 a.THEME_FUGITIVE="fugitive"
+a.THEME_CROKINOLE="crokinole"
+a.THEME_POKER="poker"
+a.THEME_CRIBBAGE="cribbage"
 
 a.MOVE="move"
 a.PICK="pick"
@@ -41,6 +44,13 @@ a.DICE="dice"
 a.SEEN="seen"
 a.STEP="step"
 a.ENGINE="engine"
+a.FLICK="flick"
+a.CLACK="clack"
+a.PEG="peg"
+a.GUTTER="gutter"
+a.CARD="card"
+a.KNOCK="knock"
+a.CHIPS="chips"
 
 SpiffBoy.Tunes.register("Main",{
 [a.THEME_ROOM]={
@@ -204,6 +214,144 @@ wave="t132 @5 v2 l4 o2 a >c e c< | a >c d+ c< | d f a f | d f g+ f"
 .." | e g+ b g+ | e g+ >d< b | a >c e c< | a e a r",
 noise="t132 l8 [v4 y1 n34 r v6 y2 n{58 70} r v4 y1 n34 n34 v6 y2 n{58 70} r]8",
 },
+[a.THEME_CROKINOLE]={
+loop=true,
+pulse1="t196 @2 v9 y2 q6"
+.." o4 a8 o5 d8 f+8 d8 a8 f+8 d8 f+8 | o5 g8 f+8 e8 d8 c+8 e8 o4 a8 o5 c+8 | o4 b8 o5 d8 g8 d8 b8 g8 d8 g8 | o5 f+8 a8 e8 f+8 d4 o4 a4 |"
+.." o4 a8 o5 d8 f+8 d8 a8 f+8 d8 f+8 | o5 g8 f+8 e8 d8 c+8 e8 o4 a8 o5 c+8 | o4 b8 o5 c+8 d8 e8 f+8 g8 a8 f+8 | o5 e8 g8 c+8 e8 d4 d4 |"
+.." o4 a8 o5 d8 f+8 d8 a8 f+8 d8 f+8 | o5 g8 f+8 e8 d8 c+8 e8 o4 a8 o5 c+8 | o4 b8 o5 d8 g8 d8 b8 g8 d8 g8 | o5 f+8 a8 e8 f+8 d4 o4 a4 |"
+.." o4 a8 o5 d8 f+8 d8 a8 f+8 d8 f+8 | o5 g8 f+8 e8 d8 c+8 e8 o4 a8 o5 c+8 | o4 b8 o5 c+8 d8 e8 f+8 g8 a8 f+8 | o5 e8 g8 c+8 e8 d4 d4 |"
+.." o5 f+8 a8 a8 g8 f+8 d8 d8 e8 | o5 f+8 g8 a8 f+8 b4 a4 | o5 g8 b8 b8 a8 g8 e8 e8 f+8 | o5 g8 f+8 e8 d8 c+4 o4 a4 |"
+.." o5 f+8 a8 a8 g8 f+8 d8 d8 e8 | o5 d8 e8 f+8 a8 g8 f+8 e8 d8 | o5 c+8 o4 a8 b8 o5 c+8 d8 e8 f+8 g8 | o5 a8 f+8 e8 c+8 d4 r4 |"
+.." o5 f+8 a8 a8 g8 f+8 d8 d8 e8 | o5 f+8 g8 a8 f+8 b4 a4 | o5 g8 b8 b8 a8 g8 e8 e8 f+8 | o5 g8 f+8 e8 d8 c+4 o4 a4 |"
+.." o5 f+8 a8 a8 g8 f+8 d8 d8 e8 | o5 d8 e8 f+8 a8 g8 f+8 e8 d8 | o5 c+8 o4 a8 b8 o5 c+8 d8 e8 f+8 g8 | o5 a8 f+8 e8 c+8 d4 r4",
+pulse2="t196 @1 v5 y3 q3"
+.." o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 | o4 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 | o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 |"
+.." o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 | o4 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 |"
+.." o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 | o4 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 | o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 |"
+.." o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 | o4 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 |"
+.." o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 | o4 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 | o4 r8 {e g b}8 r8 {e g b}8 r8 {e g b}8 r8 {e g b}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 |"
+.." o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 | o4 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 | o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 |"
+.." o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 | o4 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 | o4 r8 {e g b}8 r8 {e g b}8 r8 {e g b}8 r8 {e g b}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 |"
+.." o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 | o4 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 r8 {d g b}8 | o4 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 r8 {c+ e a}8 | o4 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8 r8 {d f+ a}8",
+wave="t196 @11 v2 q4"
+.." o3 d8 r8 r4 a8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 | o3 g8 r8 r4 d8 r8 r4 | o3 d8 r8 r4 a8 r8 r4 |"
+.." o3 d8 r8 r4 a8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 | o3 g8 r8 r4 d8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 |"
+.." o3 d8 r8 r4 a8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 | o3 g8 r8 r4 d8 r8 r4 | o3 d8 r8 r4 a8 r8 r4 |"
+.." o3 d8 r8 r4 a8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 | o3 g8 r8 r4 d8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 |"
+.." o3 d8 r8 r4 a8 r8 r4 | o3 g8 r8 r4 d8 r8 r4 | o3 e8 r8 r4 b8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 |"
+.." o3 d8 r8 r4 a8 r8 r4 | o3 g8 r8 r4 d8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 | o3 d8 r8 r4 a8 r8 r4 |"
+.." o3 d8 r8 r4 a8 r8 r4 | o3 g8 r8 r4 d8 r8 r4 | o3 e8 r8 r4 b8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 |"
+.." o3 d8 r8 r4 a8 r8 r4 | o3 g8 r8 r4 d8 r8 r4 | o3 a8 r8 r4 e8 r8 r4 | o3 d8 r8 r4 a8 r8 r4",
+noise="t196 l8"
+.." v5 y1 n34 r v3 y1 n28 n28 v5 y1 n34 r v3 y1 n28 n28 | v5 y1 n34 r v3 y1 n28 n28 v5 y1 n34 r v3 y1 n28 n28 |"
+.." v5 y1 n34 r v3 y1 n28 n28 v5 y1 n34 r v3 y1 n28 n28 | v5 y1 n34 r v3 y1 n28 n28 v5 y1 n34 r v3 y1 n28 n28 |"
+.." v5 y1 n34 r v3 y1 n28 n28 v5 y1 n34 r v3 y1 n28 n28 | v5 y1 n34 r v3 y1 n28 n28 v5 y1 n34 r v3 y1 n28 n28 |"
+.." v5 y1 n34 r v3 y1 n28 n28 v5 y1 n34 r v3 y1 n28 n28 | v5 y1 n34 r v3 y1 n28 n28 v5 y1 n34 r v3 y1 n28 n28 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 |"
+.." v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34 | v7 y1 n{30 44} r v4 y1 n34 n34 v6 y2 n{58 70} r v4 y1 n34 n34",
+},
+[a.THEME_POKER]={
+loop=true,
+pulse1="t150 @2 v9 y2 q6"
+.." r4. o4 g4 b-8 o5 c4. r4. | o5 e-4 c8 o4 b-4 g8 f4 g8 r4. | r4. o4 g4 b-8 o5 c4 e-8 f4. | o5 g-8 f8 e-8 c4. r2. |"
+.." r4. o4 a-4 o5 c8 e-4. d4 c8 | o5 e-4 c8 o4 a-4. r2. | r4. o4 g4 b-8 o5 c4. e-4 c8 | o4 b-4 g8 f4 e-8 c4. r4. |"
+.." o5 e-4. c4 o4 a-8 o5 g-4. e-4. | o5 d4. o4 b4 g8 o5 f4 d8 o4 b4. | o5 c4 o4 g8 e-4 g8 o5 c4. r4. | r4. o4 g4. b4. o5 d4. |"
+.." o5 c8 r8 c8 e-4. r2. | o5 c8 r8 c8 o4 b-4. r2. | o5 c8 r8 c8 e-4 f8 g4. r4. | o5 e-4 c8 o4 b-4. r2. |"
+.." o5 f8 r8 f8 a-4. r2. | o5 f8 r8 f8 e-4. r2. | o5 c8 r8 c8 e-4 c8 o4 b-4. g4. | o4 b-4 o5 c8 r4. r2. |"
+.." o5 e-4. c4 o4 a-8 o5 g-4. e-4. | o5 d4. o4 b4 g8 o5 f4 d8 o4 b4. | o5 c8 r8 e-8 o4 g4. o5 c4. r4. | r4. o4 g4. b4. o5 d4.",
+pulse2="t150 @1 v5 y3 q4"
+.." o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. |"
+.." o4 r4 {e- a- >c<}8 r4. r4 {e- a- >c<}8 r4. | o4 r4 {e- a- >c<}8 r4. r4 {e- a- >c<}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. |"
+.." o4 r4 {e- g- >c<}8 r4. r4 {e- g- >c<}8 r4. | o4 r4 {d f b}8 r4. r4 {d f b}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {d f b}8 r4. r4 {d f b}8 r4. |"
+.." o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. |"
+.." o4 r4 {e- a- >c<}8 r4. r4 {e- a- >c<}8 r4. | o4 r4 {e- a- >c<}8 r4. r4 {e- a- >c<}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. |"
+.." o4 r4 {e- g- >c<}8 r4. r4 {e- g- >c<}8 r4. | o4 r4 {d f b}8 r4. r4 {d f b}8 r4. | o4 r4 {e- g b-}8 r4. r4 {e- g b-}8 r4. | o4 r4 {d f b}8 r4. r4 {d f b}8 r4.",
+wave="t150 @11 v2 q5"
+.." o3 c8 r4 e-8 r4 g8 r4 a8 r4 | o3 b-8 r4 a8 r4 g8 r4 e-8 r4 | o3 c8 r4 e-8 r4 g8 r4 a8 r4 | o3 b-8 r4 a8 r4 g8 r4 e-8 r4 |"
+.." o3 f8 r4 a-8 r4 g8 r4 f8 r4 | o3 f8 r4 e-8 r4 d8 r4 c8 r4 | o3 c8 r4 e-8 r4 g8 r4 a8 r4 | o3 b-8 r4 a8 r4 g8 r4 e-8 r4 |"
+.." o3 a-8 r4 g-8 r4 e-8 r4 c8 r4 | o3 g8 r4 f8 r4 d8 r4 g8 r4 | o3 c8 r4 e-8 r4 g8 r4 a8 r4 | o3 g8 r4 f8 r4 d8 r4 g8 r4 |"
+.." o3 c8 r4 e-8 r4 g8 r4 a8 r4 | o3 b-8 r4 a8 r4 g8 r4 e-8 r4 | o3 c8 r4 e-8 r4 g8 r4 a8 r4 | o3 b-8 r4 a8 r4 g8 r4 e-8 r4 |"
+.." o3 f8 r4 a-8 r4 g8 r4 f8 r4 | o3 f8 r4 e-8 r4 d8 r4 c8 r4 | o3 c8 r4 e-8 r4 g8 r4 a8 r4 | o3 b-8 r4 a8 r4 g8 r4 e-8 r4 |"
+.." o3 a-8 r4 g-8 r4 e-8 r4 c8 r4 | o3 g8 r4 f8 r4 d8 r4 g8 r4 | o3 c8 r4 e-8 r4 g8 r4 a8 r4 | o3 g8 r4 f8 r4 d8 r4 g8 r4",
+noise="t150 l8"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 |"
+.." v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36 | v5 y1 n{50 98} r r v4 y2 n{58 70} r v3 y1 n36 v4 y1 n36 r r v4 y2 n{58 70} r v3 y1 n36",
+},
+[a.THEME_CRIBBAGE]={
+loop=true,
+pulse1="t184 @2 v9 y2 q5"
+.." o5 e8 c4 e8 c4 o4 g4 | o4 a8 o5 c4 e8 d2 | o5 d8 o4 b4 o5 d8 o4 b4 g4 | o4 a8 b4 o5 d8 c2 |"
+.." o5 e8 c4 e8 g4 e4 | o5 f8 a4 f8 e2 | o5 d8 e4 f8 d4 o4 b4 | o5 c4 e4 c4 r4 |"
+.." o5 e8 c4 e8 c4 o4 g4 | o4 a8 o5 c4 e8 d2 | o5 d8 o4 b4 o5 d8 o4 b4 g4 | o4 a8 b4 o5 d8 c2 |"
+.." o5 e8 c4 e8 g4 e4 | o5 f8 a4 f8 e2 | o5 d8 e4 f8 d4 o4 b4 | o5 c4 e4 c4 r4 |"
+.." o5 a4 g+8 a8 e4 c4 | o5 d4 e8 f8 a2 | o5 g4 f+8 g8 d4 o4 b4 | o5 c4 d8 e8 g2 |"
+.." o5 a4 g+8 a8 e4 c4 | o5 f4 e8 d8 o4 a2 | o4 b8 o5 d4 g8 f4 d4 | o5 c4 o4 g4 o5 c4 r4 |"
+.." o5 a4 g+8 a8 e4 c4 | o5 d4 e8 f8 a2 | o5 g4 f+8 g8 d4 o4 b4 | o5 c4 d8 e8 g2 |"
+.." o5 a4 g+8 a8 e4 c4 | o5 f4 e8 d8 o4 a2 | o4 b8 o5 d4 g8 f4 d4 | o5 c4 o4 g4 o5 c4 r4",
+pulse2="t184 @1 v5 y3 q3"
+.." o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 | o4 r4 {f a >c<}8 r8 r4 {f a >c<}8 r8 | o4 r4 {d g b}8 r8 r4 {d g b}8 r8 | o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 |"
+.." o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 | o4 r4 {f a >c<}8 r8 r4 {f a >c<}8 r8 | o4 r4 {d g b}8 r8 r4 {d g b}8 r8 | o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 |"
+.." o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 | o4 r4 {f a >c<}8 r8 r4 {f a >c<}8 r8 | o4 r4 {d g b}8 r8 r4 {d g b}8 r8 | o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 |"
+.." o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 | o4 r4 {f a >c<}8 r8 r4 {f a >c<}8 r8 | o4 r4 {d g b}8 r8 r4 {d g b}8 r8 | o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 |"
+.." o4 r4 {e a >c<}8 r8 r4 {e a >c<}8 r8 | o4 r4 {d f a}8 r8 r4 {d f a}8 r8 | o4 r4 {d g b}8 r8 r4 {d g b}8 r8 | o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 |"
+.." o4 r4 {e a >c<}8 r8 r4 {e a >c<}8 r8 | o4 r4 {d f a}8 r8 r4 {d f a}8 r8 | o4 r4 {d g b}8 r8 r4 {d g b}8 r8 | o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 |"
+.." o4 r4 {e a >c<}8 r8 r4 {e a >c<}8 r8 | o4 r4 {d f a}8 r8 r4 {d f a}8 r8 | o4 r4 {d g b}8 r8 r4 {d g b}8 r8 | o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8 |"
+.." o4 r4 {e a >c<}8 r8 r4 {e a >c<}8 r8 | o4 r4 {d f a}8 r8 r4 {d f a}8 r8 | o4 r4 {d g b}8 r8 r4 {d g b}8 r8 | o4 r4 {e g >c<}8 r8 r4 {e g >c<}8 r8",
+wave="t184 @11 v2 q4"
+.." o3 c8 r4. g8 r4. | o3 f8 r4. c8 r4. | o3 g8 r4. d8 r4. | o3 c8 r4. g8 r4. |"
+.." o3 c8 r4. g8 r4. | o3 f8 r4. c8 r4. | o3 g8 r4. d8 r4. | o3 c8 r4. g8 r4. |"
+.." o3 c8 r4. g8 r4. | o3 f8 r4. c8 r4. | o3 g8 r4. d8 r4. | o3 c8 r4. g8 r4. |"
+.." o3 c8 r4. g8 r4. | o3 f8 r4. c8 r4. | o3 g8 r4. d8 r4. | o3 c8 r4. g8 r4. |"
+.." o3 a8 r4. e8 r4. | o3 d8 r4. a8 r4. | o3 g8 r4. d8 r4. | o3 c8 r4. g8 r4. |"
+.." o3 a8 r4. e8 r4. | o3 d8 r4. a8 r4. | o3 g8 r4. d8 r4. | o3 c8 r4. g8 r4. |"
+.." o3 a8 r4. e8 r4. | o3 d8 r4. a8 r4. | o3 g8 r4. d8 r4. | o3 c8 r4. g8 r4. |"
+.." o3 a8 r4. e8 r4. | o3 d8 r4. a8 r4. | o3 g8 r4. d8 r4. | o3 c8 r4. g8 r4.",
+noise="t184 l8"
+.." r4 v4 y1 n36 r r4 v4 y1 n36 r | r4 v4 y1 n36 r r4 v4 y1 n36 r |"
+.." r4 v4 y1 n36 r r4 v4 y1 n36 r | r4 v4 y1 n36 r r4 v4 y1 n36 r |"
+.." r4 v4 y1 n36 r r4 v4 y1 n36 r | r4 v4 y1 n36 r r4 v4 y1 n36 r |"
+.." r4 v4 y1 n36 r r4 v4 y1 n36 r | r4 v4 y1 n36 r r4 v4 y1 n36 r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r |"
+.." v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r | v6 y1 n{30 44} r v5 y2 n{58 70} n36 v6 y1 n{30 44} r v5 y2 n{58 70} r",
+},
+[a.FLICK]={noise="t240 l32 v11 y1 n{24 40} n20",pulse1="t240 @1 v8 y1 l32 o4 c"},
+[a.CLACK]={noise="t240 l32 v11 y1 n{34 60} n28"},
+[a.PEG]={noise="t240 l32 v8 y1 n44",pulse1="t240 @1 v6 y1 l32 o5 e"},
+[a.GUTTER]={noise="t200 l32 v8 y1 n24 n20 r n18 r n16"},
+[a.CARD]={noise="t240 l32 v7 y1 n72 n40"},
+[a.KNOCK]={noise="t200 l16 v10 y1 n20 r n20"},
+[a.CHIPS]={noise="t240 l32 v7 y1 n88 r n94 n84",pulse2="t240 @1 v6 y1 l32 o6 e r g r e"},
 [a.SEEN]={pulse2="t160 @1 v12 y1 l16 o5 a r a r >d8"},
 [a.STEP]={noise="t240 l32 v6 y1 n28 r n24"},
 [a.ENGINE]={noise="t200 l16 v7 y3 n{90 84 78 72}"},

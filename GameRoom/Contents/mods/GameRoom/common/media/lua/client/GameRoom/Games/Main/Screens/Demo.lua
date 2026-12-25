@@ -9,16 +9,19 @@ require"GameRoom/Games/Main/Rules/Fleet"
 require"GameRoom/Games/Main/Screens/ChessView"
 require"GameRoom/Games/Main/Screens/ConquestDemo"
 require"GameRoom/Games/Main/Screens/FugitiveDemo"
+require"GameRoom/Games/Main/Screens/CrokinoleDemo"
+require"GameRoom/Games/Main/Screens/PokerDemo"
+require"GameRoom/Games/Main/Screens/CribbageDemo"
 
-local b=GameRoom.Main
-local x=b.Search
-local d=b.Fleet
-local y=b.FleetAI
-local g=b.Four
-local i=b.ink
+local a=GameRoom.Main
+local x=a.Search
+local d=a.Fleet
+local y=a.FleetAI
+local g=a.Four
+local i=a.ink
 
-local c=b.class()
-b.Demo=c
+local c=a.class()
+a.Demo=c
 
 local f={left=92,width=86,middle=72}
 local m=50
@@ -28,17 +31,20 @@ local z=0.3
 local A=3
 
 local B={
-[b.GAME_CHESS]={rules=b.Chess,depth=1,noise=40,budget=60,maxPly=120},
-[b.GAME_CHECKERS]={rules=b.Draughts,depth=2,noise=30,budget=60,maxPly=120},
-[b.GAME_FOUR]={rules=b.Four,depth=3,noise=10,budget=200,maxPly=42},
+[a.GAME_CHESS]={rules=a.Chess,depth=1,noise=40,budget=60,maxPly=120},
+[a.GAME_CHECKERS]={rules=a.Draughts,depth=2,noise=30,budget=60,maxPly=120},
+[a.GAME_FOUR]={rules=a.Four,depth=3,noise=10,budget=200,maxPly=42},
 }
 
 local t={
-[b.GAME_CONQUEST]=b.ConquestDemo,
-[b.GAME_FUGITIVE]=b.FugitiveDemo,
+[a.GAME_CONQUEST]=a.ConquestDemo,
+[a.GAME_FUGITIVE]=a.FugitiveDemo,
+[a.GAME_CROKINOLE]=a.CrokinoleDemo,
+[a.GAME_POKER]=a.PokerDemo,
+[a.GAME_CRIBBAGE]=a.CribbageDemo,
 }
 
-local a={
+local b={
 chessCell=10,
 chessPiece=9,
 draughtsCell=8,
@@ -80,7 +86,7 @@ if t[selected]then
 self.scene=t[selected].new(self.game)
 return
 end
-if selected==b.GAME_FLEET then
+if selected==a.GAME_FLEET then
 self.sea=d.randomSea(self.random)
 self.view=d.newView()
 self.aim=nil
@@ -118,7 +124,7 @@ e.rules.record(self.state)
 end
 self.ply=self.ply+1
 self.lastMove=h
-if self.selected==b.GAME_FOUR then
+if self.selected==a.GAME_FOUR then
 self:startFall()
 end
 local k=e.rules.result(self.state,e.rules.moves(self.state))
@@ -130,8 +136,8 @@ end
 
 function c:startFall()
 local j,e=self:fourFrame()
-local h=e+(g.ROWS-self.state.lastRow)*a.fourCell+1
-self.fall={col=self.state.lastCol,row=self.state.lastRow,y=e-a.disc-2,speed=0,target=h}
+local h=e+(g.ROWS-self.state.lastRow)*b.fourCell+1
+self.fall={col=self.state.lastCol,row=self.state.lastRow,y=e-b.disc-2,speed=0,target=h}
 end
 
 function c:tickFleet()
@@ -168,7 +174,7 @@ self:select(self.selected)
 end
 return
 end
-if self.selected==b.GAME_FLEET then
+if self.selected==a.GAME_FLEET then
 self:tickFleet()
 else
 self:tickBoard()
@@ -176,8 +182,8 @@ end
 end
 
 function c:fourFrame()
-local e=g.COLUMNS*a.fourCell
-local h=g.ROWS*a.fourCell
+local e=g.COLUMNS*b.fourCell
+local h=g.ROWS*b.fourCell
 local j=f.left+math.floor((f.width-e)/2)
 local k=f.middle-math.floor(h/2)+6
 return j,k,e,h
@@ -193,8 +199,8 @@ screen:rect(left,top,width,height,i(4))
 end
 
 function c:drawChess(screen)
-local q=b.Chess
-local e=a.chessCell
+local q=a.Chess
+local e=b.chessCell
 local l=e*8
 local h,k=n(l)
 j(screen,h,k,l,l)
@@ -210,21 +216,21 @@ for u=1,64 do
 local o=w[u]
 if o~=0 then
 local I,J=q.coords(u)
-local p=b.ChessView.SHEET[math.abs(o)]
+local p=a.ChessView.SHEET[math.abs(o)]
 local v=C
 if o<0 then
 p=p+6
 v=D
 end
-screen:layers(self.art.mini_chess,p*a.chessPiece,a.chessPiece,a.chessPiece,
+screen:layers(self.art.mini_chess,p*b.chessPiece,b.chessPiece,b.chessPiece,
 h+J*e+1,k+I*e,v)
 end
 end
 end
 
 function c:drawCheckers(screen)
-local e=b.Draughts
-local h=a.draughtsCell
+local e=a.Draughts
+local h=b.draughtsCell
 local k=h*e.SIZE
 local l,o=n(k)
 j(screen,l,o,k,k)
@@ -240,7 +246,7 @@ if p<0 then
 q=q+2
 v=F
 end
-screen:layers(self.art.mini_draughts,q*a.draughtsPiece,a.draughtsPiece,a.draughtsPiece,
+screen:layers(self.art.mini_draughts,q*b.draughtsPiece,b.draughtsPiece,b.draughtsPiece,
 l+J*h+1,o+I*h+1,v)
 end
 end
@@ -248,7 +254,7 @@ end
 
 function c:drawFour(screen)
 local e,h,p,q=self:fourFrame()
-local u=a.fourCell
+local u=b.fourCell
 j(screen,e,h,p,q)
 local v=self.state
 local k=self.fall
@@ -259,7 +265,7 @@ local w=h+(g.ROWS-o)*u+1
 if k and k.col==l and k.row==o then
 w=math.floor(k.y)
 end
-screen:layers(self.art.mini_discs,(v.cells[l][o]-1)*a.disc,a.disc,a.disc,I,w,G)
+screen:layers(self.art.mini_discs,(v.cells[l][o]-1)*b.disc,b.disc,b.disc,I,w,G)
 end
 end
 screen:sprite(self.art.mini_four_board,e,h,nil,nil,nil,2)
@@ -277,13 +283,13 @@ end
 if not ship.across then
 e=e+3
 end
-screen:layers(self.art.mini_ships,e*a.ship,a.ship,a.ship,
-left+k[1]*a.seaCell+1,top+k[2]*a.seaCell+1,H)
+screen:layers(self.art.mini_ships,e*b.ship,b.ship,b.ship,
+left+k[1]*b.seaCell+1,top+k[2]*b.seaCell+1,H)
 end
 end
 
 function c:drawFleet(screen)
-local k=a.seaSpan
+local k=b.seaSpan
 local e,h=n(k)
 j(screen,e,h,k,k)
 screen:sprite(self.art.mini_sea_grid,e,h,nil,nil,nil,2)
@@ -293,29 +299,29 @@ end
 for l=0,d.SIZE-1 do
 for o=0,d.SIZE-1 do
 local p=self.view.cells[d.cell(o,l)]
-local q=e+o*a.seaCell
-local u=h+l*a.seaCell
+local q=e+o*b.seaCell
+local u=h+l*b.seaCell
 if p==d.MISS then
-screen:sprite(self.art.mini_miss,q+a.missInset,u+a.missInset,nil,nil,nil,2)
+screen:sprite(self.art.mini_miss,q+b.missInset,u+b.missInset,nil,nil,nil,2)
 elseif p~=d.UNKNOWN then
-screen:sprite(self.art.mini_hit,q+a.hitInset,u+a.hitInset,nil,nil,nil,1)
+screen:sprite(self.art.mini_hit,q+b.hitInset,u+b.hitInset,nil,nil,nil,1)
 end
 end
 end
 if self.aim and math.floor(self.ticks/6)%2==0 then
-local l=a.seaCell+1
-screen:sprite(self.art.cursor_10,e+self.aim.x*a.seaCell,h+self.aim.y*a.seaCell,l,l,nil,1)
+local l=b.seaCell+1
+screen:sprite(self.art.cursor_10,e+self.aim.x*b.seaCell,h+self.aim.y*b.seaCell,l,l,nil,1)
 end
 end
 
 function c:draw(screen)
 if self.scene then
 self.scene:draw(screen)
-elseif self.selected==b.GAME_FLEET then
+elseif self.selected==a.GAME_FLEET then
 self:drawFleet(screen)
-elseif self.selected==b.GAME_FOUR then
+elseif self.selected==a.GAME_FOUR then
 self:drawFour(screen)
-elseif self.selected==b.GAME_CHESS then
+elseif self.selected==a.GAME_CHESS then
 self:drawChess(screen)
 else
 self:drawCheckers(screen)

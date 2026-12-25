@@ -8,6 +8,9 @@ require"GameRoom/Games/Main/Screens/HowTo/FourPages"
 require"GameRoom/Games/Main/Screens/HowTo/CheckersPages"
 require"GameRoom/Games/Main/Screens/HowTo/ConquestPages"
 require"GameRoom/Games/Main/Screens/HowTo/FugitivePages"
+require"GameRoom/Games/Main/Screens/HowTo/CrokinolePages"
+require"GameRoom/Games/Main/Screens/HowTo/PokerPages"
+require"GameRoom/Games/Main/Screens/HowTo/CribbagePages"
 
 local a=GameRoom.Main
 local g=a.Music
@@ -25,6 +28,9 @@ local f={
 [a.GAME_CHECKERS]=a.CheckersPages,
 [a.GAME_CONQUEST]=a.ConquestPages,
 [a.GAME_FUGITIVE]=a.FugitivePages,
+[a.GAME_CROKINOLE]=a.CrokinolePages,
+[a.GAME_POKER]=a.PokerPages,
+[a.GAME_CRIBBAGE]=a.CribbagePages,
 }
 local b={left=3,top=3,width=174,height=114,textTop=86,textWidth=164,markTop=8,markStep=6,markRight=8,mark=4}
 
