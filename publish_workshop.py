@@ -2,6 +2,7 @@
 
 Usage:
     python publish_workshop.py [--skip-content] [--skip-descriptions] [--skip-tags] [--dry-run]
+    python publish_workshop.py --only-preview [--dry-run]
 
 The Steam client must be running and logged on, and Project Zomboid closed: the script speaks to Steam as the game.
 
@@ -10,6 +11,8 @@ Steps, each one running even when a previous one failed:
     2. Content, preview, title, visibility and change note in one update. When Steam refuses the preview, the update is sent
        again without it.
     3. The tags of the mod's workshop.txt, then one localized description per file of the descriptions folder.
+
+With --only-preview, the preview file of an item already published is sent alone, without a change note, and no other step runs.
 """
 
 import argparse
@@ -230,6 +233,13 @@ class SteamWorkshop:
             return None
         return self._submit(handle, change_note, CONTENT_TIMEOUT_SECONDS)
 
+    def update_preview(self, published_id, preview):
+        """Submits the preview file alone, without a change note; returns the Steam result code, or None when it could not be submitted."""
+        handle = self.api.SteamAPI_ISteamUGC_StartItemUpdate(self.ugc, self.app_id, published_id)
+        if not self.api.SteamAPI_ISteamUGC_SetItemPreview(self.ugc, handle, preview.encode("utf-8")):
+            return None
+        return self._submit(handle, "")
+
     def set_description(self, published_id, language, text, change_note):
         """Submits the description of the item for the Steam language; returns the Steam result code, or None when it could not be submitted."""
         handle = self.api.SteamAPI_ISteamUGC_StartItemUpdate(self.ugc, self.app_id, published_id)
@@ -292,6 +302,7 @@ def main():
     parser.add_argument("--skip-content", action="store_true", help="do not upload the content and preview")
     parser.add_argument("--skip-descriptions", action="store_true", help="do not upload the localized descriptions")
     parser.add_argument("--skip-tags", action="store_true", help="do not upload the tags of the mod's workshop.txt")
+    parser.add_argument("--only-preview", action="store_true", help="upload the preview alone, without a change note, and run no other step")
     parser.add_argument("--dry-run", action="store_true", help="show what would be sent without contacting Steam")
     args = parser.parse_args()
 
@@ -300,13 +311,18 @@ def main():
     app_id = int(values["appid"])
     published_id = int(values["publishedfileid"])
     change_note = values.get("changenote", "")
-    tags = None if args.skip_tags else read_tags(values.get("contentfolder", ""))
+    if args.only_preview and (published_id == 0 or not values.get("previewfile")):
+        parser.error("--only-preview needs a published id and a preview file in workshop.vdf")
+    send_content = not args.skip_content and not args.only_preview
+    tags = None if args.skip_tags or args.only_preview else read_tags(values.get("contentfolder", ""))
     report, descriptions = [], None
-    if not args.skip_descriptions:
+    if not args.skip_descriptions and not args.only_preview:
         report, descriptions = usable_descriptions()
 
     if args.dry_run:
-        print("\n".join(["", "==== Report ===="] + report + dry_run_report(values, published_id, not args.skip_content, tags, descriptions)))
+        if args.only_preview:
+            report.append("preview: would send {}".format(absolute_path(values["previewfile"])))
+        print("\n".join(["", "==== Report ===="] + report + dry_run_report(values, published_id, send_content, tags, descriptions)))
         return 0
 
     try:
@@ -325,7 +341,9 @@ def main():
         if published_id == 0:
             report.append("content, tags and descriptions: SKIPPED (no published id)")
         else:
-            if not args.skip_content:
+            if args.only_preview:
+                report.append(result_line("preview", workshop.update_preview(published_id, absolute_path(values["previewfile"]))))
+            if send_content:
                 report.append(publish_content(workshop, published_id, values, change_note))
             if tags is not None:
                 report.append(result_line("tags " + ";".join(tags), workshop.set_tags(published_id, tags, change_note)))
