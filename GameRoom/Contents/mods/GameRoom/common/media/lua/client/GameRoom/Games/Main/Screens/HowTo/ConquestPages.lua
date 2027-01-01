@@ -17,7 +17,7 @@ local w={2,3}
 local n=6
 local o=7
 local x={attack={6,4,2},defence={5,3}}
-local p={6,6,11}
+local p={6,6,11,11,1}
 local q=40
 local r=8
 local y=110

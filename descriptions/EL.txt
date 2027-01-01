@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Βροχερή μέρα; Κόπηκε το ρεύμα; Τίποτα στην τηλεόραση; [b]Ανοίξτε το κουτί![/b]
+Σας παρουσιάζουμε το [b]Game Room[/b], εννέα επιτραπέζια σε μία κασέτα για το [b]SpiffBoy[/b] σας!
+Βυθίστε έναν στόλο! Κάντε ματ σε έναν βασιλιά! Κατακτήστε μια κομητεία! Ξεφύγετε από τον νόμο!
+Κανένα πιόνι να χαθεί. Κανένα ταμπλό να αναποδογυρίσει. [i]Ε, σχεδόν.[/i]
+Αποκτήστε τη δική σας σήμερα! [i]Το SpiffBoy πωλείται χωριστά.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Ναυμαχία[/b]
+Πέντε πλοία κρυμμένα σε μια θάλασσα δέκα επί δέκα. Βρείτε και βυθίστε πρώτοι τον αντίπαλο στόλο.
+
+[b]Τέσσερα στη σειρά[/b]
+Ρίξτε τα πούλια σας σε επτά στήλες. Η πρώτη γραμμή των τεσσάρων κερδίζει.
+
+[b]Σκάκι[/b]
+Κλασικό, μπλιτς ή Chess 960, μαζί με 16 προβλήματα ματ και 12 μαθήματα για αρχάριους.
+
+[b]Ντάμα[/b]
+Διεθνείς κανόνες σε ταμπλό δέκα επί δέκα, με είκοσι πούλια ανά πλευρά.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Κατάκτηση[/b]
+Δώδεκα πόλεις της κομητείας Νοξ για να κατακτήσετε με στρατιώτες και ζάρια, από το Louisville ως το March Ridge.
+
+[b]Φυγάς[/b]
+Ο ένας παίκτης κρύβεται στους δρόμους, ο άλλος οδηγεί τρία περιπολικά. Ο φυγάς έχει δώδεκα γύρους για να ξεφύγει.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Χτυπήστε τους δίσκους σας προς την κεντρική τρύπα, που αξίζει 20 πόντους. Κερδίζει όποιος φτάσει πρώτος τους 100.
+
+[b]Πόκερ[/b]
+Texas Hold'em για δύο έως τέσσερις παίκτες.
+
+[b]Cribbage[/b]
+Το παιχνίδι με τράπουλα όπου οι πόντοι μετριούνται σε ταμπλό με πείρους. Κερδίζει όποιος φτάσει πρώτος τους 121.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Προτείνετε ελεύθερα κι άλλα παιχνίδια!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Φέρτε έναν φίλο![/b]
+Παίξτε με την κονσόλα, δώστε τη απέναντι στο τραπέζι ή συνδέστε το καλώδιο link.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Τι χρειάζομαι για να παίξω;
+A: Ένα SpiffBoy. Το Game Room είναι μια κασέτα για αυτό.
+
+Q: Πού θα βρω την κασέτα;
+A: Κάπου εκεί έξω, όπου αρέσει στις κασέτες του SpiffBoy να κρύβονται.
+
+Q: Λειτουργεί στο multiplayer;
+A: Ναι, και δύο παίκτες μπορούν να αναμετρηθούν με το καλώδιο link.
+
+Q: Είναι μεταφρασμένο;
+A: Σε όλες τις γλώσσες που υποστηρίζει το παιχνίδι.
+
+Q: Είναι ασφαλές να το προσθέσω ή να το αφαιρέσω στη μέση ενός save;
+A: Ναι. Αν το αφαιρέσετε, θα χάσετε την κασέτα και το save της.
+
+Μοιραστείτε τη γνώμη σας, αναφορές bug και ιδέες στα σχόλια, τα διαβάζω όλα.
+
+Game Room © 2026 Ohhoop. Όλα τα δικαιώματα διατηρούνται. Δημιουργήθηκε με το [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Απαιτεί: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

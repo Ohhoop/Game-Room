@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Deszczowy dzień? Nie ma prądu? Nic w telewizji? [b]Otwórz pudełko![/b]
+Oto [b]Game Room[/b], dziewięć gier planszowych na jednym kartridżu na twoją konsolę [b]SpiffBoy[/b]!
+Zatop flotę! Daj królowi mata! Podbij hrabstwo! Ucieknij prawu!
+Żadnych pionków do zgubienia. Żadnej planszy do przewrócenia. [i]No, prawie.[/i]
+Zdobądź swój już dziś! [i]SpiffBoy sprzedawany osobno.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Bitwa flot[/b]
+Pięć okrętów ukrytych na morzu dziesięć na dziesięć pól. Znajdź i zatop flotę rywala jako pierwszy.
+
+[b]4 w rzędzie[/b]
+Wrzucaj krążki do siedmiu kolumn. Wygrywa pierwsza linia czterech.
+
+[b]Szachy[/b]
+Klasyczne, blitz albo Chess 960, do tego 16 zadań matowych i 12 lekcji dla początkujących.
+
+[b]Warcaby[/b]
+Zasady międzynarodowe na planszy dziesięć na dziesięć pól, po dwadzieścia pionów na stronę.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Podbój[/b]
+Dwanaście miast hrabstwa Knox do zdobycia żołnierzami i kośćmi, od Louisville po March Ridge.
+
+[b]Zbieg[/b]
+Jeden gracz ukrywa się na drogach, drugi prowadzi trzy radiowozy. Zbieg ma dwanaście tur na ucieczkę.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Pstrykaj krążki w stronę środkowego otworu, wartego 20 punktów. Wygrywa ten, kto pierwszy zdobędzie 100.
+
+[b]Poker[/b]
+Texas Hold'em dla dwóch do czterech graczy.
+
+[b]Cribbage[/b]
+Gra karciana, w której punkty liczy się na planszy z kołkami. Wygrywa ten, kto pierwszy zdobędzie 121.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Śmiało proponuj kolejne gry!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Zaproś przyjaciela![/b]
+Zagraj z konsolą, podaj ją przez stół albo podłącz kabel link.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Czego potrzebuję, żeby grać?
+A: Konsoli SpiffBoy. Game Room to kartridż do niej.
+
+Q: Gdzie znajdę kartridż?
+A: Gdzieś tam, wszędzie, gdzie kartridże SpiffBoy lubią się chować.
+
+Q: Czy to działa w trybie wieloosobowym?
+A: Tak, a dwóch graczy może zmierzyć się przez kabel link.
+
+Q: Czy jest przetłumaczony?
+A: Na wszystkie języki obsługiwane przez grę.
+
+Q: Czy można go bezpiecznie dodać lub usunąć w trakcie istniejącego zapisu?
+A: Tak. Jeśli go usuniesz, stracisz kartridż i jego zapis.
+
+Śmiało dziel się opiniami, zgłoszeniami błędów i pomysłami w komentarzach, czytam wszystko.
+
+Game Room © 2026 Ohhoop. Wszelkie prawa zastrzeżone. Stworzono przy użyciu [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Wymaga: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

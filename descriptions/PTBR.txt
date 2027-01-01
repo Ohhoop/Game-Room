@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Dia de chuva? Acabou a luz? Nada na TV? [b]Abra a caixa![/b]
+Apresentando [b]Game Room[/b], nove jogos de tabuleiro em um só cartucho para o seu [b]SpiffBoy[/b]!
+Afunde uma frota! Dê xeque-mate em um rei! Conquiste um condado! Fuja da lei!
+Nenhuma peça para perder. Nenhum tabuleiro para virar. [i]Bom, quase.[/i]
+Garanta o seu hoje mesmo! [i]SpiffBoy vendido separadamente.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Frota oculta[/b]
+Cinco navios escondidos em um mar de dez por dez. Encontre e afunde primeiro a frota adversária.
+
+[b]4 em linha[/b]
+Solte suas fichas em sete colunas. A primeira linha de quatro vence.
+
+[b]Xadrez[/b]
+Clássico, blitz ou Chess 960, mais 16 problemas de mate e 12 lições para iniciantes.
+
+[b]Damas[/b]
+Regras internacionais em um tabuleiro de dez por dez, com vinte peças de cada lado.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Conquista[/b]
+Doze cidades do condado de Knox para tomar com soldados e dados, de Louisville a March Ridge.
+
+[b]Fugitivo[/b]
+Um jogador se esconde nas estradas, o outro dirige três carros de polícia. O fugitivo tem doze turnos para escapar.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Lance seus discos em direção ao buraco central, que vale 20 pontos. O primeiro a chegar a 100 vence.
+
+[b]Pôquer[/b]
+Texas Hold'em de dois a quatro jogadores.
+
+[b]Cribbage[/b]
+O jogo de cartas pontuado em um tabuleiro de pinos. O primeiro a chegar a 121 vence.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Fique à vontade para sugerir mais jogos!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Traga um amigo![/b]
+Encare o console, passe para o outro lado da mesa ou conecte o cabo link.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Do que eu preciso para jogar?
+A: De um SpiffBoy. Game Room é um cartucho para ele.
+
+Q: Onde encontro o cartucho?
+A: Por aí, onde quer que os cartuchos de SpiffBoy gostem de se esconder.
+
+Q: Funciona no multiplayer?
+A: Sim, e dois jogadores podem se enfrentar com o cabo link.
+
+Q: Está traduzido?
+A: Para todos os idiomas que o jogo suporta.
+
+Q: É seguro adicionar ou remover no meio de um save?
+A: Sim. Se você removê-lo, vai perder o cartucho e o save dele.
+
+Fique à vontade para compartilhar seu feedback, relatos de bugs e ideias na seção de comentários, eu leio tudo.
+
+Game Room © 2026 Ohhoop. Todos os direitos reservados. Feito com o [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Requer: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

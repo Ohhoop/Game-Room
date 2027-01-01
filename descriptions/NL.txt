@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Regenachtige dag? Stroom uitgevallen? Niks op tv? [b]Maak de doos open![/b]
+Maak kennis met [b]Game Room[/b], negen bordspellen op één cartridge voor je [b]SpiffBoy[/b]!
+Laat een vloot zinken! Zet een koning schaakmat! Verover een county! Ontsnap aan de politie!
+Geen stukken om kwijt te raken. Geen bord om om te gooien. [i]Nou ja, bijna.[/i]
+Haal 'm vandaag nog! [i]SpiffBoy apart verkrijgbaar.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Zeeslag[/b]
+Vijf schepen verstopt op een zee van tien bij tien. Vind de andere vloot en breng die als eerste tot zinken.
+
+[b]4 op een rij[/b]
+Laat je schijven in zeven kolommen vallen. De eerste rij van vier wint.
+
+[b]Schaken[/b]
+Klassiek, blitz of Chess 960, plus 16 matproblemen en 12 lessen voor beginners.
+
+[b]Dammen[/b]
+Internationale regels op een bord van tien bij tien, met twintig schijven per kant.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Verovering[/b]
+Twaalf steden van Knox County om te veroveren met soldaten en dobbelstenen, van Louisville tot March Ridge.
+
+[b]Vluchteling[/b]
+De ene speler verstopt zich op de wegen, de andere bestuurt drie politieauto's. De vluchteling heeft twaalf beurten om te ontsnappen.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Schiet je schijven naar het gat in het midden, goed voor 20 punten. De eerste met 100 wint.
+
+[b]Poker[/b]
+Texas Hold'em voor twee tot vier spelers.
+
+[b]Cribbage[/b]
+Het kaartspel waarbij je de score bijhoudt op een bord met pinnen. De eerste met 121 wint.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Stel gerust meer spellen voor!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Neem een vriend mee![/b]
+Speel tegen de console, geef hem over de tafel door of sluit de linkkabel aan.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Wat heb ik nodig om te spelen?
+A: Een SpiffBoy. Game Room is een spelcassette ervoor.
+
+Q: Waar vind ik de spelcassette?
+A: Daarbuiten, overal waar SpiffBoy-spelcassettes zich graag verstoppen.
+
+Q: Werkt het in multiplayer?
+A: Ja, en twee spelers kunnen het via de linkkabel tegen elkaar opnemen.
+
+Q: Is het vertaald?
+A: In elke taal die het spel ondersteunt.
+
+Q: Kan ik het veilig toevoegen of verwijderen midden in een save?
+A: Ja. Als je het verwijdert, verlies je de spelcassette en de bijbehorende save.
+
+Deel gerust je feedback, bugmeldingen en ideeën in de reacties, ik lees alles.
+
+Game Room © 2026 Ohhoop. Alle rechten voorbehouden. Gemaakt met de [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Vereist: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

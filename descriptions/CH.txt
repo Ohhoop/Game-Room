@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+下雨天？停電了？電視沒什麼好看的？[b]打開盒子吧！[/b]
+隆重介紹 [b]Game Room[/b]，一片卡帶收錄九款桌遊，專為你的 [b]SpiffBoy[/b] 打造！
+擊沉艦隊！將死國王！征服全郡！甩掉警察！
+沒有棋子會弄丟。沒有棋盤可以掀翻。[i]嗯，差不多吧。[/i]
+今天就帶一片回家！[i]SpiffBoy 另售。[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]艦隊出擊[/b]
+五艘戰艦藏在十乘十的海面上。搶先找到並擊沉對方的艦隊。
+
+[b]四子連線[/b]
+把棋子投進七個直行。先連成四子者獲勝。
+
+[b]西洋棋[/b]
+經典對局、快棋或 Chess 960，另有 16 道殺棋習題和 12 堂新手課程。
+
+[b]跳棋[/b]
+十乘十棋盤上的國際跳棋規則，雙方各二十枚棋子。
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]征服[/b]
+用士兵和骰子拿下諾克斯郡的十二座城鎮，從 Louisville 到 March Ridge。
+
+[b]逃犯[/b]
+一名玩家藏身公路，另一名駕駛三輛警車。逃犯有十二個回合的時間逃脫。
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]克羅基諾[/b]
+把棋子彈向中央的洞，進洞得 20 分。先得 100 分者獲勝。
+
+[b]撲克[/b]
+二至四人的德州撲克。
+
+[b]克里比奇[/b]
+用插釘計分板計分的紙牌遊戲。先得 121 分者獲勝。
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+歡迎推薦更多遊戲！
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]帶個朋友來！[/b]
+挑戰主機，把它遞到桌子對面，或者插上連線電纜。
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: 我需要什麼才能玩？
+A: 一台 SpiffBoy。Game Room 是它的一片卡帶。
+
+Q: 去哪裡找這片卡帶？
+A: 就在外頭某處，SpiffBoy 卡帶喜歡躲藏的地方。
+
+Q: 支援多人遊戲嗎？
+A: 可以，兩名玩家還能用連線電纜對戰。
+
+Q: 有翻譯嗎？
+A: 支援遊戲所支援的所有語言。
+
+Q: 可以在存檔中途加入或移除嗎？
+A: 可以。如果移除它，你會失去這片卡帶和它的存檔。
+
+歡迎在留言區分享你的意見回饋、錯誤回報和點子，每一則我都會看。
+
+Game Room © 2026 Ohhoop. 保留所有權利。 使用 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] 製作。
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+需要：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

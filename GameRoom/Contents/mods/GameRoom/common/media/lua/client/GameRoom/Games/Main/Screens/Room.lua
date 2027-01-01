@@ -436,12 +436,16 @@ elseif e==d.ENTRY_HOWTO then
 self.game.sequencer:effect(c.PICK)
 self.howTo=k.new(self.game,self.selected)
 self.phase=a.PHASE_HOWTO
-elseif self:hasPlayers()and self.game.port:connected()then
+elseif self:picksCablePlayers()then
 self.game.sequencer:effect(c.PICK)
 self:askPlayers(e)
 else
 self:waitForCable()
 end
+end
+
+function a:picksCablePlayers()
+return self:hasPlayers()and self.game.port:connected()and self.game.port:leads()
 end
 
 function a:tickHowTo(input)

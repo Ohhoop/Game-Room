@@ -206,18 +206,19 @@ end
 
 function b:tryProblemMove(move)
 local e=self.rules.play(self.state,move)
-if self.mateLeft==1 then
-local l=#g.moves(self.state)==0 and g.inCheck(self.state)
+local l=#g.moves(self.state)==0
+if l or self.mateLeft==1 then
+local m=l and g.inCheck(self.state)
 self.rules.undo(self.state,e)
-if l then
+if m then
 self:commit(move)
 else
 self:refuse(move)
 end
 return
 end
-local l=2*(self.mateLeft-1)+1
-self.checking={move=move,undo=e,depth=l,search=i.new(g,self.state,l,o,false)}
+local m=2*(self.mateLeft-1)+1
+self.checking={move=move,undo=e,depth=m,search=i.new(g,self.state,m,o,false)}
 end
 
 function b:refuse(move)

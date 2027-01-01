@@ -1,41 +1,56 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
 Rainy day? Power's out? Nothing on TV? [b]Open the box![/b]
 Introducing [b]Game Room[/b], nine board games on one cartridge for your [b]SpiffBoy[/b]!
 Sink a fleet! Checkmate a king! Conquer a county! Outrun the law!
 No pieces to lose. No board to flip. [i]Well, almost.[/i]
 Get yours today! [i]SpiffBoy sold separately.[/i]
 
-Nine games, five levels of opponent, and a seat for a friend.
-
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
 [b]Fleet Strike[/b]
-Hide your ships, call your shots, and listen for the boom.
+Five ships hidden on a ten by ten sea. Find and sink the other fleet first.
 
 [b]Line Up Four[/b]
-Four in a row wins. So simple. So cruel.
+Drop discs into seven columns. The first line of four wins.
 
 [b]Chess[/b]
-The classic, the clock, Chess 960, problems to crack, and lessons for the brave beginner.
+Classic, blitz or Chess 960, plus 16 mate problems and 12 lessons for beginners.
 
 [b]Checkers[/b]
-Jump, jump again, and get yourself crowned.
+International rules on a ten by ten board, with twenty men a side.
 
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
 [b]Conquest[/b]
-Knox County is on the table. Roll the dice and take it, town by town.
+Twelve towns of Knox County to take with soldiers and dice, from Louisville to March Ridge.
 
 [b]Fugitive[/b]
-One runs, three cars follow. Seen every third turn, gone the next.
+One player hides on the roads, the other drives three police cars. The fugitive has twelve turns to get away.
 
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
 [b]Crokinole[/b]
-Take aim, flick, and knock them clean off the board.
+Flick your discs at the centre hole, worth 20 points. First to 100 wins.
 
 [b]Poker[/b]
-Texas Hold'em for two to four. Keep a straight face.
+Texas Hold'em for two to four players.
 
 [b]Cribbage[/b]
-Fifteen for two, and one peg ahead.
+The card game scored on a pegboard. First to 121 wins.
 
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Feel free to suggest more games!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
 [b]Bring a friend![/b]
 Take on the console, pass it across the table, or plug in the link cable.
 
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
 Q: What do I need to play?
 A: A SpiffBoy. Game Room is a cartridge for it.
 

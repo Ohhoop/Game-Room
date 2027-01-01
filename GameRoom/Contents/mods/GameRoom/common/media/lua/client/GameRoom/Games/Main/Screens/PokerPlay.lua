@@ -45,6 +45,7 @@ self.selection=1
 self.amount=nil
 self.said={}
 self.lastWord=nil
+self.lastSeat=nil
 self.held={}
 self.shownSeat=nil
 return self
@@ -154,22 +155,27 @@ end
 return g.current==0 and"Bet"or"Raise"
 end
 
-function b:commit(action)
-local h=self.state
-local i=h.turn
-if self.link and self.seats[i]~=c.SEAT_REMOTE and(self:deals()or self.seats[i]==c.SEAT_HUMAN)then
-self.link:sendBet(h.ply,action)
-end
-local g=self:wordFor(action)
-self.said[i]={key=g,at=self.ticks}
-self.lastWord=g
-if g=="Fold"then
+function b:say(seat,word)
+self.said[seat]={key=word,at=self.ticks}
+if word=="Fold"then
 self.game.sequencer:effect(d.CARD)
-elseif g=="PokerCheck"then
+elseif word=="PokerCheck"then
 self.game.sequencer:effect(d.KNOCK)
 else
 self.game.sequencer:effect(d.CHIPS)
 end
+end
+
+function b:commit(action)
+local h=self.state
+local g=h.turn
+if self.link and self.seats[g]~=c.SEAT_REMOTE and(self:deals()or self.seats[g]==c.SEAT_HUMAN)then
+self.link:sendBet(h.ply,action)
+end
+local i=self:wordFor(action)
+self.lastWord=i
+self.lastSeat=g
+self:say(g,i)
 a.act(h,action)
 self:afterChange()
 end
@@ -178,6 +184,7 @@ function b:startHand(cards)
 a.deal(self.state,cards)
 self.said={}
 self.lastWord=nil
+self.lastSeat=nil
 self.held={}
 self.shown=0
 self.doneTicks=0
@@ -189,7 +196,7 @@ end
 function b:tickDeal()
 if not self:deals()then
 local g=self:take(e.HAND)
-if g then
+if g and c.Cards.fresh(g.cards,{})then
 self:startHand({[self.viewer]=g.cards})
 end
 return
@@ -219,9 +226,11 @@ self.link:sendStreet(g)
 end
 else
 local h=self:take(e.STREET)
-g=h and h.cards
+if h and a.canLay(self.state,h.cards)then
+g=h.cards
 end
-if g and#g==a.streetSize(self.state)then
+end
+if g then
 self.cardTicks=0
 a.street(self.state,g)
 self:afterChange()
@@ -248,7 +257,7 @@ if self.shownSeat and self.shownSeat>=seat then
 return true
 end
 local g=self:take(e.SHOW)
-if g==nil or g.seat~=seat then
+if g==nil or g.seat~=seat or not a.canShow(self.state,seat,g.cards)then
 return false
 end
 self.state.cards[seat]=g.cards
@@ -378,12 +387,19 @@ self:tickConsole()
 elseif not self.seated or self.viewer~=h then
 self.wait=self.wait-1
 if self.wait<=0 or self.lastWord==nil then
-self:passConsole(self.state.turn,self.lastWord)
+self:passConsole(self.state.turn,nil)
 end
 elseif self.amount then
 self:tickAmount(input)
 else
 self:tickChoice(input)
+end
+end
+
+function b:tickHandover(input)
+c.CardMatch.tickHandover(self,input)
+if self.handover==nil and self.lastSeat then
+self:say(self.lastSeat,self.lastWord)
 end
 end
 

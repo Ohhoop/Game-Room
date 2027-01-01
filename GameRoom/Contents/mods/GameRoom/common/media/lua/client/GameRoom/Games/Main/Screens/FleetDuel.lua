@@ -44,15 +44,11 @@ self.enemySea=self.camps[3-player].sea
 end
 
 function a:passConsole()
-local d=nil
-if self.shot then
-d=self.banner
-end
 self.received=self.shot
 self.shot=nil
 self.placedTicks=0
 self:seat(3-self.player)
-self.handover=g.pass(self.game,self.player,self.camps[self.player].code,d)
+self.handover=g.pass(self.game,self.player,self.camps[self.player].code,nil)
 end
 
 function a:fleetPlaced()

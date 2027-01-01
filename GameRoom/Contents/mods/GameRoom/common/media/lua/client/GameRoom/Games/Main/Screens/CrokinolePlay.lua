@@ -42,6 +42,7 @@ self.spots={0,0}
 self.ticks=0
 self.heldTicks=0
 self.rolling=false
+self.holesBefore=0
 self.news=nil
 self.newsTicks=0
 self.thought=nil
@@ -74,9 +75,9 @@ if self.link and self.seats[self.state.turn]==b.SEAT_HUMAN then
 self.link:sendFlick(self.state.ply,shot)
 end
 self.spots[self.state.turn]=shot.spot
+self.holesBefore=self.state.holes[self.state.turn]
 d.shoot(self.state,shot)
 self.rolling=true
-self.inHole=false
 self.game.sequencer:effect(c.FLICK)
 end
 
@@ -178,7 +179,6 @@ end
 function a:playEvents()
 local f,g=self.state.events,self.game.sequencer
 if f.hole then
-self.inHole=true
 g:effect(c.STAR)
 elseif f.clack then
 g:effect(c.CLACK)
@@ -195,10 +195,11 @@ self:playEvents()
 return
 end
 self.rolling=false
+local f=self.state.turn
 if d.settle(self.state)then
 self:tell("NoHit",j)
 self.game.sequencer:effect(c.REFUSE)
-elseif self.inHole then
+elseif self.state.holes[f]>self.holesBefore then
 self:tell("InHole",j)
 end
 if self.state.gain then
@@ -287,13 +288,21 @@ self:tickTurn(input)
 end
 end
 
+function a:gainText()
+local f=self.state.gain
+if f.points==0 then
+return e("Draw")
+end
+return e("PlayerShort",f.side).." +"..f.points
+end
+
 function a:statusLines()
 if self.result then
 return{self:resultText()}
 end
 local f=self.state
 if f.gain and self.newsTicks<=k then
-return{e("Round",f.round),e("PlayerShort",f.gain.side).." +"..f.gain.points}
+return{e("Round",f.round),self:gainText()}
 end
 if self.newsTicks>0 then
 return{e(self.news)}
@@ -307,6 +316,9 @@ return{e("Thinking")}
 end
 if g==b.SEAT_REMOTE then
 return{e("PlayerTurn",f.turn)}
+end
+if self.step==a.STEP_PLACE then
+return{e("PlaceDisc")}
 end
 return{e("Aim")}
 end

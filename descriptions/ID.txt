@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Hari hujan? Listrik padam? Tak ada acara TV? [b]Buka kotaknya![/b]
+Inilah [b]Game Room[/b], sembilan permainan papan dalam satu kartrid untuk [b]SpiffBoy[/b] milikmu!
+Tenggelamkan armada! Skakmat sang raja! Taklukkan satu county! Kabur dari hukum!
+Tak ada bidak yang hilang. Tak ada papan yang bisa dibalik. [i]Yah, hampir.[/i]
+Dapatkan milikmu hari ini! [i]SpiffBoy dijual terpisah.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Adu Armada[/b]
+Lima kapal tersembunyi di laut sepuluh kali sepuluh. Temukan dan tenggelamkan armada lawan lebih dulu.
+
+[b]Empat Baris[/b]
+Jatuhkan kepingmu ke tujuh kolom. Barisan empat yang pertama menang.
+
+[b]Catur[/b]
+Klasik, kilat, atau Chess 960, ditambah 16 soal skakmat dan 12 pelajaran untuk pemula.
+
+[b]Dam[/b]
+Aturan internasional di papan sepuluh kali sepuluh, dengan dua puluh bidak di tiap sisi.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Penaklukan[/b]
+Dua belas kota di Knox County untuk direbut dengan prajurit dan dadu, dari Louisville sampai March Ridge.
+
+[b]Buronan[/b]
+Satu pemain bersembunyi di jalanan, pemain lain mengemudikan tiga mobil polisi. Buronan punya dua belas giliran untuk lolos.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Sentil kepingmu ke lubang tengah yang bernilai 20 poin. Yang pertama mencapai 100 menang.
+
+[b]Poker[/b]
+Texas Hold'em untuk dua sampai empat pemain.
+
+[b]Cribbage[/b]
+Permainan kartu yang skornya dihitung di papan pasak. Yang pertama mencapai 121 menang.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Jangan ragu mengusulkan permainan lain!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Ajak teman![/b]
+Lawan konsolnya, oper ke seberang meja, atau colokkan kabel link.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Apa yang kubutuhkan untuk bermain?
+A: Sebuah SpiffBoy. Game Room adalah kartrid untuknya.
+
+Q: Di mana aku bisa menemukan kartridnya?
+A: Di luar sana, di mana pun kartrid SpiffBoy suka bersembunyi.
+
+Q: Apakah bisa di multiplayer?
+A: Ya, dan dua pemain bisa bertanding lewat kabel link.
+
+Q: Apakah sudah diterjemahkan?
+A: Ke semua bahasa yang didukung game ini.
+
+Q: Apakah aman ditambahkan atau dihapus di tengah save yang sedang berjalan?
+A: Ya. Jika kamu menghapusnya, kamu akan kehilangan kartrid beserta save-nya.
+
+Silakan bagikan masukan, laporan bug, dan idemu di kolom komentar, aku membaca semuanya.
+
+Game Room © 2026 Ohhoop. Hak cipta dilindungi. Dibuat dengan [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Membutuhkan: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

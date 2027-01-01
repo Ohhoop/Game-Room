@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Zi ploioasă? S-a luat curentul? Nimic la televizor? [b]Deschide cutia![/b]
+Vă prezentăm [b]Game Room[/b], nouă jocuri de societate pe o singură casetă pentru [b]SpiffBoy[/b]-ul tău!
+Scufundă o flotă! Dă-i șah mat unui rege! Cucerește un comitat! Fugi de lege!
+Nicio piesă de pierdut. Nicio tablă de răsturnat. [i]Mă rog, aproape.[/i]
+Ia-l pe al tău chiar azi! [i]SpiffBoy se vinde separat.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Foc naval[/b]
+Cinci nave ascunse pe o mare de zece pe zece. Găsește și scufundă primul flota adversă.
+
+[b]4 în linie[/b]
+Lasă-ți jetoanele să cadă în șapte coloane. Prima linie de patru câștigă.
+
+[b]Șah[/b]
+Clasic, blitz sau Chess 960, plus 16 probleme de mat și 12 lecții pentru începători.
+
+[b]Dame[/b]
+Reguli internaționale pe o tablă de zece pe zece, cu douăzeci de piese de fiecare parte.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Cucerire[/b]
+Douăsprezece orașe din comitatul Knox de cucerit cu soldați și zaruri, de la Louisville la March Ridge.
+
+[b]Fugar[/b]
+Un jucător se ascunde pe drumuri, celălalt conduce trei mașini de poliție. Fugarul are douăsprezece ture ca să scape.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Trimite-ți discurile cu un bobârnac spre gaura din centru, care valorează 20 de puncte. Primul la 100 câștigă.
+
+[b]Poker[/b]
+Texas Hold'em pentru doi până la patru jucători.
+
+[b]Cribbage[/b]
+Jocul de cărți la care scorul se ține pe o tablă cu pioni. Primul la 121 câștigă.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Nu ezita să propui și alte jocuri!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Adu un prieten![/b]
+Înfruntă consola, dă-o peste masă sau conectează cablul link.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: De ce am nevoie ca să joc?
+A: De un SpiffBoy. Game Room este un cartuș pentru el.
+
+Q: Unde găsesc cartușul?
+A: Pe undeva, oriunde le place cartușelor SpiffBoy să se ascundă.
+
+Q: Merge în multiplayer?
+A: Da, iar doi jucători se pot înfrunta prin cablul link.
+
+Q: Este tradus?
+A: În toate limbile pe care le suportă jocul.
+
+Q: E sigur să-l adaug sau să-l scot în mijlocul unei salvări?
+A: Da. Dacă îl scoți, vei pierde cartușul și salvarea lui.
+
+Nu ezita să lași păreri, rapoarte de bug-uri și idei în secțiunea de comentarii, citesc tot.
+
+Game Room © 2026 Ohhoop. Toate drepturile rezervate. Creat cu [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Necesită: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

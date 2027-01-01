@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Jour de pluie ? Panne de courant ? Rien à la télé ? [b]Ouvrez la boîte ![/b]
+Voici [b]Game Room[/b], neuf jeux de société sur une seule cassette pour votre [b]SpiffBoy[/b] !
+Coulez une flotte ! Matez un roi ! Conquérez un comté ! Semez la police !
+Aucune pièce à perdre. Aucun plateau à renverser. [i]Enfin, presque.[/i]
+Procurez-vous la vôtre dès aujourd'hui ! [i]SpiffBoy vendue séparément.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Tir naval[/b]
+Cinq navires cachés sur une mer de dix cases sur dix. Trouvez et coulez la flotte adverse en premier.
+
+[b]Aligne 4[/b]
+Lâchez vos jetons dans sept colonnes. La première ligne de quatre gagne.
+
+[b]Échecs[/b]
+Classique, blitz ou Chess 960, plus 16 problèmes de mat et 12 leçons pour débutants.
+
+[b]Dames[/b]
+Règles internationales sur un damier de dix cases sur dix, avec vingt pions par camp.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Conquête[/b]
+Douze villes du comté de Knox à prendre avec des soldats et des dés, de Louisville à March Ridge.
+
+[b]Fugitif[/b]
+Un joueur se cache sur les routes, l'autre conduit trois voitures de police. Le fugitif a douze tours pour s'échapper.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Pichenotte[/b]
+Tirez vos disques vers le trou central, qui vaut 20 points. Le premier à 100 gagne.
+
+[b]Poker[/b]
+Texas Hold'em de deux à quatre joueurs.
+
+[b]Crible[/b]
+Le jeu de cartes qui se compte sur une planche à chevilles. Le premier à 121 gagne.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+N'hésitez pas à proposer d'autres jeux !
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Invitez un ami ![/b]
+Affrontez la console, passez-la de l'autre côté de la table ou branchez le câble link.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q : De quoi ai-je besoin pour jouer ?
+A : D'une SpiffBoy. Game Room est une cassette pour elle.
+
+Q : Où trouver la cassette ?
+A : Quelque part, là où les cassettes SpiffBoy aiment se cacher.
+
+Q : Est-ce que ça fonctionne en multijoueur ?
+A : Oui, et deux joueurs peuvent s'affronter avec le câble link.
+
+Q : Est-ce traduit ?
+A : Dans toutes les langues prises en charge par le jeu.
+
+Q : Puis-je l'ajouter ou le retirer en cours de partie sans risque ?
+A : Oui. Si vous le retirez, vous perdrez la cassette et sa sauvegarde.
+
+N'hésitez pas à partager vos commentaires, rapports de bugs et idées dans la section commentaires, je lis tout.
+
+Game Room © 2026 Ohhoop. Tous droits réservés. Créé avec le [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Requiert : [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

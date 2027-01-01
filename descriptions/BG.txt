@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Дъждовен ден? Няма ток? Нищо по телевизията? [b]Отворете кутията![/b]
+Представяме ви [b]Game Room[/b], девет настолни игри на една касета за вашия [b]SpiffBoy[/b]!
+Потопете флот! Матирайте цар! Завладейте окръг! Избягайте от закона!
+Няма фигури за губене. Няма дъска за обръщане. [i]Е, почти.[/i]
+Вземете своята още днес! [i]SpiffBoy се продава отделно.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Морски бой[/b]
+Пет кораба, скрити в море десет на десет полета. Намерете и потопете чуждия флот първи.
+
+[b]Четири в редица[/b]
+Пускайте пуловете си в седем колони. Печели първата редица от четири.
+
+[b]Шах[/b]
+Класика, блиц или Chess 960, плюс 16 задачи за мат и 12 урока за начинаещи.
+
+[b]Дама[/b]
+Международни правила на дъска десет на десет полета, с по двайсет пула на страна.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Завоевание[/b]
+Дванайсет града в окръг Нокс, които се превземат с войници и зарове, от Louisville до March Ridge.
+
+[b]Беглец[/b]
+Единият играч се крие по пътищата, другият кара три полицейски коли. Беглецът има дванайсет хода, за да се измъкне.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Крокинол[/b]
+Чукайте пуловете си към дупката в центъра, която носи 20 точки. Печели първият, който стигне 100.
+
+[b]Покер[/b]
+Тексас Холдем за двама до четирима играчи.
+
+[b]Крибидж[/b]
+Играта с карти, в която точките се броят на дъска с колчета. Печели първият, който стигне 121.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Не се колебайте да предложите още игри!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Доведете приятел![/b]
+Играйте срещу конзолата, подайте я през масата или включете линк кабела.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Какво ми трябва, за да играя?
+A: SpiffBoy. Game Room е касета за него.
+
+Q: Къде да намеря касетата?
+A: Някъде там, където касетите за SpiffBoy обичат да се крият.
+
+Q: Работи ли в мултиплейър?
+A: Да, и двама играчи могат да се срещнат по линк кабела.
+
+Q: Преведена ли е?
+A: На всички езици, които играта поддържа.
+
+Q: Безопасно ли е да го добавя или премахна по средата на запис?
+A: Да. Ако го премахнете, ще загубите касетата и нейния запис.
+
+Споделяйте мнения, доклади за бъгове и идеи в коментарите, чета всичко.
+
+Game Room © 2026 Ohhoop. Всички права запазени. Създадено с [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Изисква: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

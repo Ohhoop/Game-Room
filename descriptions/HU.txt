@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Esős nap? Elment az áram? Semmi a tévében? [b]Nyisd ki a dobozt![/b]
+Íme a [b]Game Room[/b], kilenc társasjáték egyetlen kazettán a [b]SpiffBoy[/b] konzolodra!
+Süllyessz el egy flottát! Adj mattot egy királynak! Hódíts meg egy megyét! Szökj meg a törvény elől!
+Nincs elveszíthető bábu. Nincs felborítható tábla. [i]Na jó, majdnem.[/i]
+Szerezd be még ma! [i]A SpiffBoy külön kapható.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Flottacsata[/b]
+Öt hajó rejtőzik egy tízszer tízes tengeren. Találd meg és süllyeszd el előbb a másik flottát.
+
+[b]Négyes sor[/b]
+Ejtsd a korongjaidat hét oszlopba. Az első négyes sor nyer.
+
+[b]Sakk[/b]
+Klasszikus, villám vagy Chess 960, továbbá 16 mattfeladvány és 12 lecke kezdőknek.
+
+[b]Dáma[/b]
+Nemzetközi szabályok tízszer tízes táblán, oldalanként húsz bábuval.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Hódítás[/b]
+Knox megye tizenkét városa, amelyeket katonákkal és kockákkal foglalhatsz el, Louisville-től March Ridge-ig.
+
+[b]Szökevény[/b]
+Az egyik játékos az utakon rejtőzik, a másik három rendőrautót vezet. A szökevénynek tizenkét köre van a menekülésre.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Pöccintsd a korongjaidat a középső lyuk felé, amely 20 pontot ér. Az nyer, aki előbb ér el 100 pontot.
+
+[b]Póker[/b]
+Texas Hold'em két-négy játékosnak.
+
+[b]Cribbage[/b]
+Kártyajáték, amelynek pontjait pöcöktáblán számolják. Az nyer, aki előbb ér el 121 pontot.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Nyugodtan javasolj további játékokat!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Hívd meg egy barátod![/b]
+Játssz a konzol ellen, add át az asztal fölött, vagy csatlakoztasd a link kábelt.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Mi kell a játékhoz?
+A: Egy SpiffBoy. A Game Room egy játékkazetta hozzá.
+
+Q: Hol találom a játékkazettát?
+A: Odakint, bárhol, ahol a SpiffBoy játékkazetták szeretnek elbújni.
+
+Q: Működik többjátékos módban?
+A: Igen, és két játékos a link kábelen is összemérheti az erejét.
+
+Q: Le van fordítva?
+A: A játék által támogatott összes nyelvre.
+
+Q: Biztonságos egy meglévő mentés közben hozzáadni vagy eltávolítani?
+A: Igen. Ha eltávolítod, elveszíted a játékkazettát és a mentését.
+
+Nyugodtan írd meg a visszajelzéseidet, hibajelentéseidet és ötleteidet a hozzászólásokban, mindent elolvasok.
+
+Game Room © 2026 Ohhoop. Minden jog fenntartva. Készült a [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] segítségével.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Szükséges: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

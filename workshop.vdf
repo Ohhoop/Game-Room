@@ -1,10 +1,10 @@
 "workshopitem"
 {
 	"appid"		"108600"
-	"publishedfileid"		""
+	"publishedfileid"		"0"
 	"title"		"Game Room - A SpiffBoy Game"
 	"visibility"		"0"
 	"contentfolder"		"GameRoom/Contents"
-	"previewfile"		"../Development/art/label/poster.png"
+	"previewfile"		"../Development/art/presentation/thumbnail.gif"
 	"changenote"		"0.1.0: First release"
 }

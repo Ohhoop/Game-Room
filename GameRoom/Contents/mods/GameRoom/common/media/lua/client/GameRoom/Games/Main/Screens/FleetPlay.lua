@@ -9,9 +9,9 @@ require"GameRoom/Games/Main/Screens/Common"
 require"GameRoom/Games/Main/Screens/FleetDraw"
 
 local e=GameRoom.Main
-local c=e.Music
+local d=e.Music
 local g=e.Link
-local b=e.Fleet
+local c=e.Fleet
 local u=e.FleetAI
 local h=e.FleetDraw
 local o=e.Common
@@ -20,7 +20,7 @@ local f=e.gameText
 local a=e.class()
 e.FleetPlay=a
 
-local i=b.SIZE
+local i=c.SIZE
 local m=h.PHASE_PLACE
 local n=h.PHASE_READY
 local p=h.PHASE_BATTLE
@@ -41,10 +41,10 @@ self.config=config
 self.link=config.link
 self.vsConsole=config.mode==e.MODE_CONSOLE
 self.phase=m
-self.mySea=b.newSea()
-self.myView=b.newView()
+self.mySea=c.newSea()
+self.myView=c.newView()
 self.enemySea=nil
-self.enemyView=b.newView()
+self.enemyView=c.newView()
 self.x,self.y=0,0
 self.across=true
 self.turn=l
@@ -66,53 +66,53 @@ return self
 end
 
 function a:theme()
-return c.THEME_FLEET
+return d.THEME_FLEET
 end
 
 function a:placingLength()
-return b.LENGTHS[#self.mySea.ships+1]
+return c.LENGTHS[#self.mySea.ships+1]
 end
 
 function a:clampPlacement()
-local d=self:placingLength()
+local b=self:placingLength()
 local k,s=i-1,i-1
 if self.across then
-k=i-d
+k=i-b
 else
-s=i-d
+s=i-b
 end
 self.x=SpiffBoy.clamp(self.x,0,k)
 self.y=SpiffBoy.clamp(self.y,0,s)
 end
 
 function a:soundResult(result)
-local d=c.MISS
-if result==b.RESULT_SUNK then
-d=c.SUNK
-elseif result==b.RESULT_HIT then
-self.hits=self.hits%#c.HITS+1
-d=c.HITS[self.hits]
+local b=d.MISS
+if result==c.RESULT_SUNK then
+b=d.SUNK
+elseif result==c.RESULT_HIT then
+self.hits=self.hits%#d.HITS+1
+b=d.HITS[self.hits]
 end
-self.game.sequencer:effect(d)
+self.game.sequencer:effect(b)
 end
 
 function a:showShot(result,x,y,ship)
 self.shot={x=x,y=y,result=result,ticks=0,ship=nil}
-if result==b.RESULT_SUNK then
+if result==c.RESULT_SUNK then
 self.shot.ship=ship
 end
 self.banner=B[result]
 self.bannerTicks=v
-self.game.sequencer:effect(c.FIRE)
+self.game.sequencer:effect(d.FIRE)
 end
 
 function a:finish(won)
 self.result={won=won}
 self.game:stopTheme()
 if won then
-self.game.sequencer:effect(c.WIN)
+self.game.sequencer:effect(d.WIN)
 else
-self.game.sequencer:effect(c.LOSE)
+self.game.sequencer:effect(d.LOSE)
 end
 end
 
@@ -128,7 +128,7 @@ self.x,self.y=4,4
 end
 
 function a:tickPlace(input)
-local d=self.game.sequencer
+local b=self.game.sequencer
 if self.shakeTicks>0 then
 self.shakeTicks=self.shakeTicks-1
 end
@@ -139,25 +139,25 @@ local k,s=self.keys:step(input)
 if k~=0 or s~=0 then
 self.x,self.y=self.x+k,self.y+s
 self:clampPlacement()
-d:effect(c.MOVE)
+b:effect(d.MOVE)
 end
 if input.pressed.b then
 self.across=not self.across
 self:clampPlacement()
-d:effect(c.ROTATE)
+b:effect(d.ROTATE)
 end
 if not input.pressed.a then
 return
 end
-if not b.fits(self.mySea,self:placingLength(),self.x,self.y,self.across)then
+if not c.fits(self.mySea,self:placingLength(),self.x,self.y,self.across)then
 self.shakeTicks=w
-d:effect(c.REFUSE)
+b:effect(d.REFUSE)
 return
 end
-b.place(self.mySea,self.x,self.y,self.across)
+c.place(self.mySea,self.x,self.y,self.across)
 self.placedTicks=z
-d:effect(c.PLACE)
-if not b.complete(self.mySea)then
+b:effect(d.PLACE)
+if not c.complete(self.mySea)then
 self:clampPlacement()
 return
 end
@@ -166,7 +166,7 @@ end
 
 function a:fleetPlaced()
 if self.vsConsole then
-self.enemySea=b.randomSea(self.game.random)
+self.enemySea=c.randomSea(self.game.random)
 self:startBattle()
 return
 end
@@ -175,19 +175,19 @@ self.phase=n
 end
 
 function a:fire()
-local d,k=self.x,self.y
-if self.myView.cells[b.cell(d,k)]~=b.UNKNOWN then
-self.game.sequencer:effect(c.REFUSE)
+local b,k=self.x,self.y
+if self.myView.cells[c.cell(b,k)]~=c.UNKNOWN then
+self.game.sequencer:effect(d.REFUSE)
 return
 end
 if self.link then
-self.link:sendFire(d,k)
+self.link:sendFire(b,k)
 self.waiting=true
 return
 end
-local s,t,x=b.receive(self.enemySea,d,k)
-b.mark(self.myView,d,k,s,self.enemySea.ships[t])
-self:afterMyShot(s,x,d,k,self.enemySea.ships[t])
+local s,t,x=c.receive(self.enemySea,b,k)
+c.mark(self.myView,b,k,s,self.enemySea.ships[t])
+self:afterMyShot(s,x,b,k,self.enemySea.ships[t])
 end
 
 function a:afterMyShot(result,allSunk,x,y,ship)
@@ -201,17 +201,25 @@ self.turn=j
 self.delay=q
 end
 
-function a:takeShot(x,y)
-local d,s,t=b.receive(self.mySea,x,y)
-local k=self.mySea.ships[s]
-if self.link then
-self.link:sendAnswer(x,y,d,s,k,t)
+function a:answerShot(x,y,result,index,allSunk)
+if result==c.RESULT_SUNK then
+self.link:sendAnswer(x,y,result,index,self.mySea.ships[index],allSunk)
 else
-b.mark(self.enemyView,x,y,d,k)
+self.link:sendAnswer(x,y,result,0,nil,allSunk)
+end
+end
+
+function a:takeShot(x,y)
+local b,k,s=c.receive(self.mySea,x,y)
+local t=self.mySea.ships[k]
+if self.link then
+self:answerShot(x,y,b,k,s)
+else
+c.mark(self.enemyView,x,y,b,t)
 end
 self.focusMine=true
-self:showShot(d,x,y,k)
-if t then
+self:showShot(b,x,y,t)
+if s then
 self:finish(false)
 return
 end
@@ -223,8 +231,8 @@ self.delay=self.delay-1
 if self.delay>0 then
 return
 end
-local d,k=u.choose(self.enemyView,self.config.level,self.game.random)
-self:takeShot(d,k)
+local b,k=u.choose(self.enemyView,self.config.level,self.game.random)
+self:takeShot(b,k)
 end
 
 function a:tickBattle(input)
@@ -237,11 +245,11 @@ end
 if self.waiting then
 return
 end
-local d,k=self.keys:step(input)
-if d~=0 or k~=0 then
-self.x=SpiffBoy.clamp(self.x+d,0,i-1)
+local b,k=self.keys:step(input)
+if b~=0 or k~=0 then
+self.x=SpiffBoy.clamp(self.x+b,0,i-1)
 self.y=SpiffBoy.clamp(self.y+k,0,i-1)
-self.game.sequencer:effect(c.MOVE)
+self.game.sequencer:effect(d.MOVE)
 end
 if input.pressed.a then
 self:fire()
@@ -250,25 +258,27 @@ end
 
 function a:readLink()
 local s=self.link
-local d=s:receive()
-while d do
-if d.kind==g.READY then
+local b=s:receive()
+while b do
+if b.kind==g.READY then
 self.otherReady=true
-elseif d.kind==g.FIRE and self.result==nil and self.phase==p and self.turn==j then
-self:takeShot(d.x,d.y)
-elseif d.kind==g.ANSWER and self.waiting and self.result==nil then
+elseif b.kind==g.FIRE and self.result==nil and self.phase==p and self.turn==j
+and c.canReceive(self.mySea,b.x,b.y)then
+self:takeShot(b.x,b.y)
+elseif b.kind==g.ANSWER and self.waiting and self.result==nil and b.x==self.x and b.y==self.y
+and c.canMark(self.myView,b.x,b.y,b.result,b.index,b.ship)then
 self.waiting=false
-local k=d.ship
-k.length=b.LENGTHS[d.index]
-b.mark(self.myView,d.x,d.y,d.result,k)
-self:afterMyShot(d.result,d.allSunk,d.x,d.y,k)
-elseif d.kind==g.RESIGN and self.result==nil then
+local k=b.ship
+k.length=c.LENGTHS[b.index]
+c.mark(self.myView,b.x,b.y,b.result,k)
+self:afterMyShot(b.result,b.allSunk,b.x,b.y,k)
+elseif b.kind==g.RESIGN and self.result==nil then
 self:finish(true)
-elseif d.kind==g.BYE and self.result==nil then
+elseif b.kind==g.BYE and self.result==nil then
 self.game:openRoom()
 return
 end
-d=s:receive()
+b=s:receive()
 end
 end
 
@@ -280,20 +290,20 @@ self:finish(false)
 end
 
 function a:tickPause(input)
-local d=input.pressed
-if d.up or d.down then
+local b=input.pressed
+if b.up or b.down then
 self.pauseSelection=o.wrap(self.pauseSelection,1,2)
-self.game.sequencer:effect(c.MOVE)
+self.game.sequencer:effect(d.MOVE)
 end
-if d.b or d.start then
+if b.b or b.start then
 self.paused=false
-self.game.sequencer:effect(c.BACK)
-elseif d.a then
+self.game.sequencer:effect(d.BACK)
+elseif b.a then
 self.paused=false
 if self.pauseSelection==A then
 self:resign()
 else
-self.game.sequencer:effect(c.PICK)
+self.game.sequencer:effect(d.PICK)
 end
 end
 end
@@ -344,7 +354,7 @@ if input.pressed.a or input.pressed.start then
 if self.link then
 self.link:sendSignal(g.BYE)
 end
-self.game.sequencer:effect(c.PICK)
+self.game.sequencer:effect(d.PICK)
 self.game:openRoom()
 end
 return
@@ -356,7 +366,7 @@ end
 if input.pressed.start then
 self.paused=true
 self.pauseSelection=r
-self.game.sequencer:effect(c.PICK)
+self.game.sequencer:effect(d.PICK)
 return
 end
 self:tickPhase(input)
@@ -376,7 +386,7 @@ end
 return f("YouLose")
 end
 if self.phase==m then
-return f(b.NAMES[#self.mySea.ships+1])
+return f(c.NAMES[#self.mySea.ships+1])
 end
 if self.phase==n then
 return f("PlayerTurn",3-self.link:seat())

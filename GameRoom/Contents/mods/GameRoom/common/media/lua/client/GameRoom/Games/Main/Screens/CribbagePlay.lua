@@ -155,7 +155,7 @@ end
 function b:tickDeal()
 if not self:deals()then
 local f=self:take(g.DEAL)
-if f then
+if f and c.Cards.fresh(f.cards,{})then
 self:startDeal({[self.viewer]=f.cards})
 end
 return
@@ -256,7 +256,9 @@ self.link:sendStarter(f)
 end
 else
 local h=self:take(g.STARTER)
-f=h and h.card
+if h and a.canStart(self.state,h.card)then
+f=h.card
+end
 end
 if not f then
 return
@@ -354,10 +356,11 @@ self.link:sendCrib(self.state.crib)
 return true
 end
 local f=self:take(g.CRIB)
-if f then
+if f and a.canBeCrib(self.state,f.cards)then
 self.state.crib=f.cards
+return true
 end
-return f~=nil
+return false
 end
 
 function b:tickCount(input)

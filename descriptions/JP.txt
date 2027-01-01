@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+雨の日？停電？テレビもつまらない？[b]箱を開けよう！[/b]
+[b]SpiffBoy[/b]用カートリッジ1本にボードゲーム9本、[b]Game Room[/b]登場！
+艦隊を沈めろ！キングを詰ませろ！郡を征服しろ！警察を振り切れ！
+なくす駒なし。ひっくり返す盤なし。[i]まあ、だいたいは。[/i]
+今すぐ手に入れよう！[i]SpiffBoyは別売りです。[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]艦隊戦[/b]
+10×10の海に隠れた5隻の船。相手の艦隊を先に見つけて沈めよう。
+
+[b]四目並べ[/b]
+7つの列にコマを落とそう。先に4つ並べたほうが勝ち。
+
+[b]チェス[/b]
+定番の対局、早指し、Chess 960に加えて、詰め問題16問と初心者向けレッスン12回。
+
+[b]チェッカー[/b]
+10×10の盤で遊ぶ国際ルール。コマは各20個。
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]征服[/b]
+ノックス郡の12の町を兵とサイコロで奪い取れ。LouisvilleからMarch Ridgeまで。
+
+[b]逃亡者[/b]
+1人は道路に身を隠し、もう1人は3台のパトカーを走らせる。逃亡者は12ターン逃げ切れば勝ち。
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]おはじき[/b]
+中央の穴をめがけて円盤をはじこう。穴に入れば20点。先に100点で勝ち。
+
+[b]ポーカー[/b]
+2人から4人で遊ぶテキサスホールデム。
+
+[b]クリベッジ[/b]
+ペグボードで点数を数えるカードゲーム。先に121点で勝ち。
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+追加してほしいゲームがあれば、気軽に提案してください！
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]友だちを呼ぼう！[/b]
+本体に挑むもよし、テーブル越しに手渡すもよし、通信ケーブルをつなぐもよし。
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: 遊ぶには何が必要ですか？
+A: SpiffBoyです。Game RoomはSpiffBoy用のカセットです。
+
+Q: カセットはどこで見つかりますか？
+A: 外の世界の、SpiffBoyのカセットが隠れていそうなところならどこでも。
+
+Q: マルチプレイで使えますか？
+A: はい。通信ケーブルで2人対戦もできます。
+
+Q: 翻訳されていますか？
+A: ゲームが対応しているすべての言語に翻訳されています。
+
+Q: プレイ中のセーブに追加・削除しても大丈夫ですか？
+A: はい。削除すると、カセットとそのセーブデータは失われます。
+
+感想、バグ報告、アイデアなど、お気軽にコメント欄へどうぞ。すべて読んでいます。
+
+Game Room © 2026 Ohhoop. All rights reserved. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url]で制作。
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+必須: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

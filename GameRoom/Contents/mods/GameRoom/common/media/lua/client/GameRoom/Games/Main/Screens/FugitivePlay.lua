@@ -15,18 +15,18 @@ local b=GameRoom.Main
 local i=b.Music
 local f=b.Link
 local c=b.Fugitive
-local j=b.FugitiveAI
-local k=b.FugitiveDraw
+local k=b.FugitiveAI
+local l=b.FugitiveDraw
 local o=b.Match
-local l=b.Handover
-local d=b.gameText
+local j=b.Handover
+local e=b.gameText
 
 local a=setmetatable(b.class(),o)
 b.FugitivePlay=a
 
-local e=c.RUNNER
+local d=c.RUNNER
 local h=c.POLICE
-local p=k.GLIDE_TICKS
+local p=l.GLIDE_TICKS
 local m=30
 local q=100
 local r=50
@@ -60,7 +60,9 @@ if self.link and self.state then
 self.link:sendCars(self.state.cars)
 end
 if config.mode==b.MODE_TWO and config.codes then
-self.handover=l.choose(game,e)
+self.handover=j.choose(game,d)
+elseif config.mode==b.MODE_TWO then
+self.handover=j.pass(game,d,nil,nil)
 end
 return self
 end
@@ -103,14 +105,19 @@ if self.result then
 return true
 end
 if self.config.mode==b.MODE_TWO then
-return self.fresh or(self.state.side==e and not self.passing)
+return self.fresh or(self.state.side==d and not self.passing)
 end
-return self.seats[e]==b.SEAT_HUMAN
+return self.seats[d]==b.SEAT_HUMAN
 end
 
 function a:tell(key,ticks)
 self.banner=key
 self.bannerTicks=ticks
+end
+
+function a:tellSeen()
+self:tell("Seen",q)
+self.game.sequencer:effect(i.SEEN)
 end
 
 function a:checkEnd()
@@ -122,13 +129,12 @@ return false
 end
 
 function a:afterRun()
-if self.state.side==e then
+if self.state.side==d then
 self:offer()
 return
 end
 if self.state.seenTurn==self.state.turn then
-self:tell("Seen",q)
-self.game.sequencer:effect(i.SEEN)
+self:tellSeen()
 end
 self.passing=self.config.mode==b.MODE_TWO
 self.fresh=self.passing
@@ -154,7 +160,7 @@ function a:afterDrive()
 if self:checkEnd()then
 return
 end
-self.passing=self.config.mode==b.MODE_TWO and self.state.side==e
+self.passing=self.config.mode==b.MODE_TWO and self.state.side==d
 self:offer()
 end
 
@@ -195,7 +201,7 @@ function a:hearRun(data)
 local g=self.state
 local n=c.isSeen(g.turn)
 local s=data.spot>=1 and data.spot<=c.SPOTS
-if data.turn~=g.turn or g.side~=e or n~=s or(data.twice and not g.sprint)then
+if data.turn~=g.turn or g.side~=d or n~=s or(data.twice and not g.sprint)then
 return
 end
 c.hearRun(g,data.twice,data.spot)
@@ -239,7 +245,7 @@ local g=table.remove(self.received,1)
 if not g then
 return
 end
-if g.kind==f.RUN and self.seats[e]==b.SEAT_REMOTE then
+if g.kind==f.RUN and self.seats[d]==b.SEAT_REMOTE then
 self:hearRun(g)
 elseif g.kind==f.DRIVE and self.seats[h]==b.SEAT_REMOTE then
 self:answerDrive(g)
@@ -255,10 +261,10 @@ return
 end
 self.wait=m
 local g,n=self.config.level,self.game.random
-if self.state.side==e then
-self:run(j.run(self.state,g,n))
+if self.state.side==d then
+self:run(k.run(self.state,g,n))
 else
-self:drive(j.drive(self.state,g,n),false)
+self:drive(k.drive(self.state,g,n),false)
 end
 end
 
@@ -296,7 +302,7 @@ if g==b.SEAT_REMOTE or self.asked then
 self:tickRemote()
 elseif g==b.SEAT_CONSOLE then
 self:tickConsole()
-elseif self.state.side==e then
+elseif self.state.side==d then
 self:tickRunner(input)
 else
 self:tickPolice(input)
@@ -321,13 +327,11 @@ end
 function a:passConsole()
 self.passing=false
 self.fresh=false
-local g,n=nil,nil
-if self.state.side==e then
+local g=nil
+if self.state.side==d then
 g=self.code
-elseif self.state.seenTurn==self.state.turn then
-n="Seen"
 end
-self.handover=l.pass(self.game,self.state.side,g,n)
+self.handover=j.pass(self.game,self.state.side,g,nil)
 end
 
 function a:tickHandover(input)
@@ -336,6 +340,13 @@ if self.handover.code then
 self.code=self.handover.code
 end
 self.handover=nil
+self:consoleTaken()
+end
+end
+
+function a:consoleTaken()
+if self.state.side==h and self.state.seenTurn==self.state.turn then
+self:tellSeen()
 end
 end
 
@@ -390,40 +401,40 @@ end
 
 function a:statusLines()
 if self.result then
-if self.state and self.state.winner==e then
-return{d("Escaped"),self:resultText()}
+if self.state and self.state.winner==d then
+return{e("Escaped"),self:resultText()}
 elseif self.state and self.state.winner==h then
-return{d("Caught"),self:resultText()}
+return{e("Caught"),self:resultText()}
 end
 return{self:resultText()}
 end
 if self.state==nil then
-return{d("Waiting")}
+return{e("Waiting")}
 end
 if self.bannerTicks>0 then
-return{d(self.banner)}
+return{e(self.banner)}
 end
 local g=self.seats[self.state.side]
 if g==b.SEAT_CONSOLE then
-return{d("Thinking")}
+return{e("Thinking")}
 end
 if g==b.SEAT_REMOTE then
-return{d("PlayerTurn",self.state.side)}
+return{e("PlayerTurn",self.state.side)}
 end
 if self.state.side==h then
-return{d("MoveCar",self.state.car),d("StayHere")}
+return{e("MoveCar",self.state.car),e("StayHere")}
 end
 if self.state.sprint then
-return{d("GoWhere"),d("RunTwice")}
+return{e("GoWhere"),e("RunTwice")}
 end
-return{d("GoWhere")}
+return{e("GoWhere")}
 end
 
 function a:draw(screen)
 if self.handover then
 self.handover:draw(screen)
 else
-k.draw(self,screen,self:statusLines())
+l.draw(self,screen,self:statusLines())
 end
 if self.result==nil then
 self.pause:draw(screen)

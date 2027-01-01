@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Ngày mưa? Mất điện? TV chẳng có gì xem? [b]Mở hộp ra nào![/b]
+Xin giới thiệu [b]Game Room[/b], chín trò chơi cờ bàn trong một băng game dành cho chiếc [b]SpiffBoy[/b] của bạn!
+Đánh chìm hạm đội! Chiếu hết quân vua! Chinh phục cả quận! Chạy thoát pháp luật!
+Không quân cờ nào để mất. Không bàn cờ nào để lật. [i]Ờ thì, gần như vậy.[/i]
+Sở hữu ngay hôm nay! [i]SpiffBoy bán riêng.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Hải chiến[/b]
+Năm con tàu ẩn trên vùng biển mười nhân mười ô. Hãy tìm và đánh chìm hạm đội đối phương trước.
+
+[b]Bốn quân thẳng hàng[/b]
+Thả quân vào bảy cột. Hàng bốn quân đầu tiên sẽ thắng.
+
+[b]Cờ vua[/b]
+Cờ cổ điển, cờ chớp hoặc Chess 960, cùng 16 thế cờ chiếu hết và 12 bài học cho người mới.
+
+[b]Cờ đam[/b]
+Luật quốc tế trên bàn cờ mười nhân mười ô, mỗi bên hai mươi quân.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Chinh phục[/b]
+Mười hai thị trấn của quận Knox để chiếm bằng lính và xúc xắc, từ Louisville đến March Ridge.
+
+[b]Kẻ chạy trốn[/b]
+Một người chơi ẩn mình trên các con đường, người kia lái ba xe cảnh sát. Kẻ chạy trốn có mười hai lượt để thoát thân.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Búng đĩa của bạn về phía lỗ giữa, trị giá 20 điểm. Ai đạt 100 điểm trước sẽ thắng.
+
+[b]Poker[/b]
+Texas Hold'em cho hai đến bốn người chơi.
+
+[b]Cribbage[/b]
+Trò chơi bài tính điểm trên bảng cắm chốt. Ai đạt 121 điểm trước sẽ thắng.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Cứ thoải mái đề xuất thêm trò chơi nhé!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Rủ thêm bạn![/b]
+Đấu với máy, chuyền máy qua bàn, hoặc cắm cáp link.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Tôi cần gì để chơi?
+A: Một chiếc SpiffBoy. Game Room là một băng game dành cho nó.
+
+Q: Tôi tìm băng game ở đâu?
+A: Ngoài kia, ở bất cứ nơi nào băng game SpiffBoy thích ẩn nấp.
+
+Q: Có chơi được ở chế độ nhiều người không?
+A: Có, và hai người chơi có thể đấu với nhau qua cáp link.
+
+Q: Có được dịch không?
+A: Sang mọi ngôn ngữ mà game hỗ trợ.
+
+Q: Thêm hoặc gỡ mod giữa chừng bản lưu có an toàn không?
+A: Có. Nếu gỡ nó, bạn sẽ mất băng game và bản lưu của nó.
+
+Cứ thoải mái chia sẻ góp ý, báo lỗi và ý tưởng trong phần bình luận, tôi đọc hết.
+
+Game Room © 2026 Ohhoop. Bảo lưu mọi quyền. Được làm bằng [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Yêu cầu: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

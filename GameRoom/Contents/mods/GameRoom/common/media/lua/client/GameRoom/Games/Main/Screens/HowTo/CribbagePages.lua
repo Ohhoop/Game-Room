@@ -18,7 +18,7 @@ local B={30,5,10,43,12,27}
 local C={[5]=1,[6]=2}
 local s=40
 local i={centre=88,titleTop=10,left=72,top=25,step=9}
-local n={48,30,5,46}
+local n={48,30,5,51}
 local v=45
 local g={left=30,top=26,step=21,count=136}
 local d={top=24,width=28,height=18}

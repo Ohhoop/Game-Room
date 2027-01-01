@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Regnig dag? Strömavbrott? Inget på tv? [b]Öppna lådan![/b]
+Vi presenterar [b]Game Room[/b], nio brädspel på en kassett till din [b]SpiffBoy[/b]!
+Sänk en flotta! Sätt en kung schackmatt! Erövra ett county! Spring ifrån lagen!
+Inga pjäser att tappa bort. Inget bräde att välta. [i]Nåja, nästan.[/i]
+Skaffa din i dag! [i]SpiffBoy säljs separat.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Sänka skepp[/b]
+Fem skepp gömda på ett hav med tio gånger tio rutor. Hitta och sänk den andra flottan först.
+
+[b]Fyra i rad[/b]
+Släpp dina brickor i sju kolumner. Den första raden med fyra vinner.
+
+[b]Schack[/b]
+Klassiskt, blixt eller Chess 960, plus 16 mattproblem och 12 lektioner för nybörjare.
+
+[b]Dam[/b]
+Internationella regler på ett bräde med tio gånger tio rutor och tjugo brickor per sida.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Erövring[/b]
+Tolv städer i Knox County att ta med soldater och tärningar, från Louisville till March Ridge.
+
+[b]Flykten[/b]
+Den ena spelaren gömmer sig på vägarna, den andra kör tre polisbilar. Rymlingen har tolv turer på sig att komma undan.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Knäpp dina brickor mot hålet i mitten, som ger 20 poäng. Först till 100 vinner.
+
+[b]Poker[/b]
+Texas Hold'em för två till fyra spelare.
+
+[b]Cribbage[/b]
+Kortspelet där poängen räknas på ett bräde med pinnar. Först till 121 vinner.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Föreslå gärna fler spel!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Ta med en vän![/b]
+Utmana konsolen, skicka den över bordet eller koppla in länkkabeln.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Vad behöver jag för att spela?
+A: En SpiffBoy. Game Room är en spelkassett till den.
+
+Q: Var hittar jag spelkassetten?
+A: Där ute, var helst SpiffBoy-kassetter gillar att gömma sig.
+
+Q: Fungerar det i multiplayer?
+A: Ja, och två spelare kan mötas över länkkabeln.
+
+Q: Är det översatt?
+A: Till alla språk som spelet stöder.
+
+Q: Är det säkert att lägga till eller ta bort mitt i ett sparat spel?
+A: Ja. Om du tar bort det förlorar du spelkassetten och dess sparade spel.
+
+Dela gärna din feedback, buggrapporter och idéer i kommentarsfältet, jag läser allt.
+
+Game Room © 2026 Ohhoop. Alla rättigheter förbehållna. Gjort med [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Kräver: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

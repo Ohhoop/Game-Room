@@ -136,6 +136,19 @@ state.phase=a.PHASE_STARTER
 end
 end
 
+function a.canStart(state,card)
+local c={}
+for i,e in pairs(state.hands)do
+for j,g in ipairs(e)do
+c[g]=true
+end
+end
+for g,e in ipairs(state.crib)do
+c[e]=true
+end
+return state.phase==a.PHASE_STARTER and b.fresh({card},c)
+end
+
 function a.turnStarter(state,card)
 state.starter=card
 state.turn=3-state.dealer
@@ -344,6 +357,24 @@ local c={
 j(e,1,0)*n,y(g),k*r,z(hand,starter,crib),p,
 }
 return c,c[1]+c[2]+c[3]+c[4]+c[5]
+end
+
+function a.canBeCrib(state,cards)
+local c={[state.starter]=true}
+for e=1,2 do
+for k,g in ipairs(state.laid[e])do
+c[g]=true
+end
+end
+if not b.fresh(cards,c)then
+return false
+end
+for g,e in ipairs(state.crib)do
+if d(cards,e)==nil then
+return false
+end
+end
+return true
 end
 
 function a.countNext(state)

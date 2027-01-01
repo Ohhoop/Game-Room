@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+비 오는 날? 정전? 볼 만한 방송도 없다고요? [b]상자를 열어 보세요![/b]
+[b]SpiffBoy[/b] 카트리지 하나에 담긴 보드게임 아홉 가지, [b]Game Room[/b]을 소개합니다!
+함대를 격침하세요! 킹을 체크메이트하세요! 카운티를 정복하세요! 경찰을 따돌리세요!
+잃어버릴 말도 없고, 뒤엎을 판도 없습니다. [i]뭐, 거의요.[/i]
+지금 바로 장만하세요! [i]SpiffBoy는 별도 판매입니다.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]함대 격전[/b]
+10×10 바다에 숨은 배 다섯 척. 상대 함대를 먼저 찾아 격침하세요.
+
+[b]사목 놓기[/b]
+일곱 개의 열에 말을 떨어뜨리세요. 먼저 넷을 이으면 승리합니다.
+
+[b]체스[/b]
+클래식, 블리츠, Chess 960에 더해 메이트 문제 16개와 초보자를 위한 수업 12개.
+
+[b]체커[/b]
+10×10 판에서 두는 국제 규칙, 양쪽에 말 스무 개씩.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]정복[/b]
+녹스 카운티의 마을 열두 곳을 병사와 주사위로 차지하세요. Louisville부터 March Ridge까지.
+
+[b]도망자[/b]
+한 명은 도로에 숨고, 다른 한 명은 경찰차 세 대를 몹니다. 도망자는 열두 턴을 버티면 탈출합니다.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]크로키놀[/b]
+가운데 구멍을 향해 원반을 튕기세요. 구멍에 넣으면 20점. 먼저 100점을 얻으면 승리합니다.
+
+[b]포커[/b]
+두 명에서 네 명까지 즐기는 텍사스 홀덤.
+
+[b]크리비지[/b]
+페그 보드로 점수를 세는 카드 게임. 먼저 121점을 얻으면 승리합니다.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+추가했으면 하는 게임이 있다면 편하게 제안해 주세요!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]친구를 데려오세요![/b]
+콘솔과 겨루거나, 테이블 너머로 건네거나, 링크 케이블을 연결하세요.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: 플레이하려면 무엇이 필요한가요?
+A: SpiffBoy가 필요합니다. Game Room은 SpiffBoy용 카트리지입니다.
+
+Q: 카트리지는 어디서 찾나요?
+A: 바깥 어딘가, SpiffBoy 카트리지가 숨어 있기 좋아하는 곳이라면 어디든요.
+
+Q: 멀티플레이에서 작동하나요?
+A: 네, 링크 케이블로 두 명이 대전할 수도 있습니다.
+
+Q: 번역되어 있나요?
+A: 게임이 지원하는 모든 언어로 번역되어 있습니다.
+
+Q: 진행 중인 세이브에 추가하거나 제거해도 안전한가요?
+A: 네. 제거하면 카트리지와 그 세이브 데이터를 잃게 됩니다.
+
+피드백, 버그 제보, 아이디어를 댓글란에 자유롭게 남겨 주세요. 전부 읽고 있습니다.
+
+Game Room © 2026 Ohhoop. 모든 권리 보유. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url]로 제작되었습니다.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+필수: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

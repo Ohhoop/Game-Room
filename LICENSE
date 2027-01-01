@@ -4,8 +4,8 @@ Copyright (c) 2026 Ohhoop. All rights reserved, except as written below.
 
 This licence covers Game Room: its code, its art, its sounds, its music
 and its texts, in this repository, in the Steam Workshop items that ship it,
-and in every copy of them. The rules of the classic board games it holds
-belong to no one.
+and in every copy of them. It claims no right over the rules of the games
+Game Room holds, nor over the games that inspired them.
 
 Game Room is a cartridge for SpiffBoy, made with the SpiffBoy SDK.
 SpiffBoy and the SpiffBoy SDK keep their own licences. This licence does
@@ -55,7 +55,12 @@ disagree, they prevail.
    Project Zomboid and Spiffo belong to The Indie Stone. Game Room is
    not official and is not affiliated with The Indie Stone.
 
-5. No warranty
+5. Other games
+
+   Some games of Game Room are inspired by existing board games. Game Room
+   is not affiliated with, sponsored by or endorsed by their owners.
+
+6. No warranty
 
    Game Room is provided as is, without warranty of any kind. Ohhoop
    is not liable for any damage arising from its use.

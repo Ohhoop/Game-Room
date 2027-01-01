@@ -246,13 +246,19 @@ self:drawPiece(screen,d*b.KING,x,y)
 end
 
 function c:taken(side)
-local q,v=b.losses(self.play.state)
-local d,o,p=v,6,n
+local d={0,0,0,0,0,0}
+for o,j in ipairs(self.play.history)do
+local g=math.abs(j.undo.move.captured)
+if j.side==side and g>0 then
+d[g]=d[g]+1
+end
+end
+local o,p=6,n
 if side==2 then
-d,o,p=q,0,m
+o,p=0,m
 end
 local g={}
-for w,j in ipairs(u)do
+for q,j in ipairs(u)do
 if d[j]>0 then
 g[#g+1]={sheet="mini_chess",cell=c.SHEET[j]+o,size=a.mini,shades=p,count=d[j]}
 end

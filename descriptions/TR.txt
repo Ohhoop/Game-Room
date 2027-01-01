@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Yağmurlu gün mü? Elektrik mi kesildi? Televizyonda hiçbir şey yok mu? [b]Kutuyu açın![/b]
+Karşınızda [b]Game Room[/b], [b]SpiffBoy[/b]'unuz için tek kartuşta dokuz masa oyunu!
+Bir filoyu batırın! Bir şahı mat edin! Bir ilçeyi fethedin! Kanundan kaçın!
+Kaybolacak taş yok. Devrilecek tahta yok. [i]Eh, neredeyse.[/i]
+Hemen bugün edinin! [i]SpiffBoy ayrı satılır.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Filo Savaşı[/b]
+On çarpı on karelik bir denizde saklı beş gemi. Karşı filoyu ilk siz bulup batırın.
+
+[b]Dörtlü Dizi[/b]
+Pullarınızı yedi sütuna bırakın. İlk dörtlü sıra kazanır.
+
+[b]Satranç[/b]
+Klasik, yıldırım ya da Chess 960, ayrıca 16 mat problemi ve yeni başlayanlar için 12 ders.
+
+[b]Dama[/b]
+On çarpı on karelik tahtada uluslararası kurallar, her tarafta yirmi taş.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Fetih[/b]
+Knox County'nin on iki şehrini askerler ve zarlarla ele geçirin, Louisville'den March Ridge'e kadar.
+
+[b]Kaçak[/b]
+Bir oyuncu yollarda saklanır, diğeri üç polis arabasını sürer. Kaçağın kurtulmak için on iki turu vardır.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Disklerinizi 20 puan değerindeki orta deliğe doğru fiskeleyin. 100 puana ilk ulaşan kazanır.
+
+[b]Poker[/b]
+İki ila dört oyuncu için Texas Hold'em.
+
+[b]Cribbage[/b]
+Puanların çubuklu bir tahtada sayıldığı kart oyunu. 121 puana ilk ulaşan kazanır.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Başka oyunlar önermekten çekinmeyin!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Bir arkadaşınızı getirin![/b]
+Konsola meydan okuyun, masanın karşısına uzatın ya da link kablosunu takın.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Oynamak için neye ihtiyacım var?
+A: Bir SpiffBoy'a. Game Room onun için bir kartuş.
+
+Q: Kartuşu nerede bulurum?
+A: Dışarıda bir yerlerde, SpiffBoy kartuşlarının saklanmayı sevdiği her yerde.
+
+Q: Çok oyunculu modda çalışıyor mu?
+A: Evet, ayrıca iki oyuncu link kablosuyla karşılaşabilir.
+
+Q: Çevirisi var mı?
+A: Oyunun desteklediği tüm dillerde.
+
+Q: Bir kaydın ortasında eklemek veya kaldırmak güvenli mi?
+A: Evet. Kaldırırsanız kartuşu ve kaydını kaybedersiniz.
+
+Geri bildirimlerinizi, hata raporlarınızı ve fikirlerinizi yorumlar bölümünde paylaşmaktan çekinmeyin, hepsini okuyorum.
+
+Game Room © 2026 Ohhoop. Tüm hakları saklıdır. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url] ile yapıldı.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Gerekli: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

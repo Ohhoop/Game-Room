@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Sadepäivä? Sähköt poikki? Ei mitään telkkarissa? [b]Avaa laatikko![/b]
+Tässä se on: [b]Game Room[/b], yhdeksän lautapeliä yhdellä kasetilla [b]SpiffBoyllesi[/b]!
+Upota laivasto! Tee kuninkaasta matti! Valloita piirikunta! Pakene lakia!
+Ei kadonneita nappuloita. Ei lautaa kaadettavaksi. [i]No, melkein.[/i]
+Hanki omasi tänään! [i]SpiffBoy myydään erikseen.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Laivanupotus[/b]
+Viisi laivaa piilossa kymmenen kertaa kymmenen ruudun merellä. Etsi ja upota toisen laivasto ensin.
+
+[b]Neljän suora[/b]
+Pudota kiekkosi seitsemään sarakkeeseen. Ensimmäinen neljän suora voittaa.
+
+[b]Shakki[/b]
+Klassinen, pikapeli tai Chess 960, lisäksi 16 mattitehtävää ja 12 oppituntia aloittelijoille.
+
+[b]Tammi[/b]
+Kansainväliset säännöt kymmenen kertaa kymmenen ruudun laudalla, kaksikymmentä nappulaa kummallakin.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Valloitus[/b]
+Kaksitoista Knoxin piirikunnan kaupunkia vallattavaksi sotilailla ja nopilla, Louisvillestä March Ridgeen.
+
+[b]Karkuri[/b]
+Toinen pelaaja piileskelee teillä, toinen ajaa kolmea poliisiautoa. Karkurilla on kaksitoista vuoroa aikaa paeta.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Näpäytä kiekkosi kohti keskireikää, josta saa 20 pistettä. Ensimmäisenä 100 pisteeseen päässyt voittaa.
+
+[b]Pokeri[/b]
+Texas Hold'em kahdesta neljään pelaajalle.
+
+[b]Cribbage[/b]
+Korttipeli, jonka pisteet lasketaan tappilaudalla. Ensimmäisenä 121 pisteeseen päässyt voittaa.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Ehdota vapaasti lisää pelejä!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Tuo kaveri mukaan![/b]
+Haasta konsoli, ojenna se pöydän yli tai kytke linkkikaapeli.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Mitä tarvitsen pelaamiseen?
+A: SpiffBoyn. Game Room on sille tehty pelikasetti.
+
+Q: Mistä löydän pelikasetin?
+A: Jostain tuolta, mistä SpiffBoyn pelikasetit nyt tykkäävätkin piileskellä.
+
+Q: Toimiiko se moninpelissä?
+A: Kyllä, ja kaksi pelaajaa voi kohdata linkkikaapelilla.
+
+Q: Onko se käännetty?
+A: Kaikille kielille, joita peli tukee.
+
+Q: Onko turvallista lisätä tai poistaa se kesken tallennuksen?
+A: Kyllä. Jos poistat sen, menetät pelikasetin ja sen tallennuksen.
+
+Jaa palautteesi, bugiraporttisi ja ideasi kommenttiosiossa, luen kaiken.
+
+Game Room © 2026 Ohhoop. Kaikki oikeudet pidätetään. Tehty työkalulla [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Vaatii: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Deštivý den? Nejde proud? Nic v televizi? [b]Otevřete krabici![/b]
+Představujeme [b]Game Room[/b], devět deskových her na jedné kazetě pro váš [b]SpiffBoy[/b]!
+Potopte flotilu! Dejte králi mat! Dobuďte okres! Utečte zákonu!
+Žádné figurky ke ztracení. Žádná deska k převrácení. [i]No, skoro.[/i]
+Pořiďte si ji ještě dnes! [i]SpiffBoy se prodává samostatně.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Námořní boj[/b]
+Pět lodí ukrytých na moři deset krát deset polí. Najděte a potopte soupeřovu flotilu jako první.
+
+[b]Čtyři v řadě[/b]
+Vhazujte žetony do sedmi sloupců. Vyhrává první řada čtyř.
+
+[b]Šachy[/b]
+Klasická hra, blesková hra nebo Chess 960, k tomu 16 matových úloh a 12 lekcí pro začátečníky.
+
+[b]Dáma[/b]
+Mezinárodní pravidla na desce deset krát deset polí, dvacet kamenů na každé straně.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Dobývání[/b]
+Dvanáct měst okresu Knox, která dobýváte vojáky a kostkami, od Louisville po March Ridge.
+
+[b]Uprchlík[/b]
+Jeden hráč se skrývá na silnicích, druhý řídí tři policejní auta. Uprchlík má dvanáct tahů na útěk.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Crokinole[/b]
+Cvrnkejte kameny k otvoru uprostřed, který je za 20 bodů. Vyhrává, kdo má první 100.
+
+[b]Poker[/b]
+Texas Hold'em pro dva až čtyři hráče.
+
+[b]Cribbage[/b]
+Karetní hra, ve které se body počítají na desce s kolíčky. Vyhrává, kdo má první 121.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Klidně navrhněte další hry!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Přiveďte kamaráda![/b]
+Vyzvěte konzoli, podejte ji přes stůl nebo zapojte link kabel.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Co potřebuji ke hraní?
+A: SpiffBoy. Game Room je pro něj herní kazeta.
+
+Q: Kde najdu herní kazetu?
+A: Někde tam venku, kde se herní kazety SpiffBoy rády schovávají.
+
+Q: Funguje to v multiplayeru?
+A: Ano, a dva hráči se mohou utkat přes link kabel.
+
+Q: Je to přeložené?
+A: Do všech jazyků, které hra podporuje.
+
+Q: Je bezpečné ho přidat nebo odebrat uprostřed hry?
+A: Ano. Pokud ho odeberete, přijdete o herní kazetu i její uloženou hru.
+
+Své postřehy, hlášení chyb a nápady klidně pište do komentářů, čtu všechno.
+
+Game Room © 2026 Ohhoop. Všechna práva vyhrazena. Vytvořeno pomocí [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Vyžaduje: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

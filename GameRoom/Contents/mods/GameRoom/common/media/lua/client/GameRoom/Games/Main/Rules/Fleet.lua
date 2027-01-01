@@ -106,6 +106,35 @@ end
 error("GameRoom: Fleet Strike could not lay a fleet at random")
 end
 
+function a.inside(x,y)
+return x>=0 and x<b and y>=0 and y<b
+end
+
+function a.canReceive(sea,x,y)
+return a.inside(x,y)and not sea.shots[a.cell(x,y)]
+end
+
+function a.canMark(view,x,y,result,index,ship)
+if not a.inside(x,y)or view.cells[a.cell(x,y)]~=a.UNKNOWN then
+return false
+end
+if result==a.RESULT_MISS or result==a.RESULT_HIT then
+return true
+end
+if result~=a.RESULT_SUNK or a.LENGTHS[index]==nil then
+return false
+end
+local d=false
+for g,c in ipairs(a.shipCells(a.LENGTHS[index],ship.x,ship.y,ship.across))do
+local f=c[1]==x and c[2]==y
+if not a.inside(c[1],c[2])or(not f and view.cells[a.cell(c[1],c[2])]~=a.HIT)then
+return false
+end
+d=d or f
+end
+return d
+end
+
 function a.receive(sea,x,y)
 local f=a.cell(x,y)
 sea.shots[f]=true

@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+วันฝนตก? ไฟดับ? ทีวีไม่มีอะไรดู? [b]เปิดกล่องเลย![/b]
+ขอแนะนำ [b]Game Room[/b] เกมกระดานเก้าเกมในตลับเดียวสำหรับ [b]SpiffBoy[/b] ของคุณ!
+จมกองเรือ! รุกฆาตคิง! พิชิตทั้งเคาน์ตี! หนีให้พ้นกฎหมาย!
+ไม่มีตัวหมากให้หาย ไม่มีกระดานให้คว่ำ [i]ก็... เกือบละนะ[/i]
+รีบเป็นเจ้าของวันนี้! [i]SpiffBoy ขายแยก[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]ศึกกองเรือ[/b]
+เรือห้าลำซ่อนอยู่ในทะเลขนาดสิบคูณสิบ หาและจมกองเรือของอีกฝ่ายให้ได้ก่อน
+
+[b]เรียงสี่[/b]
+หย่อนเหรียญลงในเจ็ดคอลัมน์ ใครเรียงสี่ได้ก่อนชนะ
+
+[b]หมากรุก[/b]
+แบบคลาสสิก บลิทซ์ หรือ Chess 960 พร้อมโจทย์รุกฆาต 16 ข้อและบทเรียน 12 บทสำหรับมือใหม่
+
+[b]หมากฮอส[/b]
+กติกาสากลบนกระดานสิบคูณสิบ ฝ่ายละยี่สิบตัว
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]พิชิต[/b]
+สิบสองเมืองในน็อกซ์เคาน์ตีให้ยึดด้วยทหารและลูกเต๋า ตั้งแต่ Louisville ถึง March Ridge
+
+[b]ผู้หลบหนี[/b]
+ผู้เล่นคนหนึ่งซ่อนตัวบนถนน อีกคนขับรถตำรวจสามคัน ผู้หลบหนีมีสิบสองตาให้หนีให้พ้น
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]โครคิโนล[/b]
+ดีดแผ่นของคุณไปที่รูตรงกลางซึ่งมีค่า 20 แต้ม ใครถึง 100 แต้มก่อนชนะ
+
+[b]โป๊กเกอร์[/b]
+เท็กซัสโฮลเอ็มสำหรับผู้เล่นสองถึงสี่คน
+
+[b]คริบเบจ[/b]
+เกมไพ่ที่นับแต้มบนกระดานหมุด ใครถึง 121 แต้มก่อนชนะ
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+อยากให้มีเกมอะไรเพิ่ม เสนอมาได้เลย!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]ชวนเพื่อนมาเล่น![/b]
+ท้าสู้กับเครื่อง ส่งเครื่องข้ามโต๊ะ หรือเสียบสายลิงก์
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: ต้องมีอะไรถึงจะเล่นได้?
+A: SpiffBoy หนึ่งเครื่อง Game Room คือตลับเกมสำหรับเครื่องนี้
+
+Q: หาตลับเกมได้ที่ไหน?
+A: ข้างนอกนั่น ที่ไหนก็ได้ที่ตลับ SpiffBoy ชอบไปซ่อน
+
+Q: เล่นแบบผู้เล่นหลายคนได้ไหม?
+A: ได้ และผู้เล่นสองคนยังดวลกันผ่านสายลิงก์ได้ด้วย
+
+Q: มีแปลภาษาไหม?
+A: ทุกภาษาที่เกมรองรับ
+
+Q: เพิ่มหรือลบกลางเซฟได้อย่างปลอดภัยไหม?
+A: ได้ ถ้าลบ ตลับเกมและเซฟของมันจะหายไป
+
+คอมเมนต์ความเห็น บั๊ก และไอเดียได้ ผมอ่านทุกข้อความ
+
+Game Room © 2026 Ohhoop. สงวนลิขสิทธิ์ สร้างด้วย [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url]
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+ต้องมี: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom

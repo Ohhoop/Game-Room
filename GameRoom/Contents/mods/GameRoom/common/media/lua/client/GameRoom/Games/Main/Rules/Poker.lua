@@ -3,7 +3,7 @@ require"GameRoom/Games/Main/Class"
 require"GameRoom/Games/Main/Rules/Cards"
 
 local r=GameRoom.Main
-local n=r.Cards
+local i=r.Cards
 
 local f={}
 r.Poker=f
@@ -28,20 +28,20 @@ f.HAND_KEYS={
 "HighCard","Pair","TwoPairs","ThreeKind","Straight","Flush","FullHouse","FourKind","StraightFlush","RoyalFlush",
 }
 
-local j=14
-local x=1
+local k=14
+local y=1
 local p=2
-local y=4
+local z=4
 local h=15
-local z,A,B,C,D,E,F,G,s,H=1,2,3,4,5,6,7,8,9,10
+local A,B,C,D,E,F,G,H,s,I=1,2,3,4,5,6,7,8,9,10
 local t=h*h*h*h*h
 local u={5,10,15,25,40,60,100,150,200}
-local I=5
-local J=3
+local J=5
+local K=3
 
 local function v(present)
 local a=0
-for b=j,p,-1 do
+for b=k,p,-1 do
 if present[b]then
 a=a+1
 if a==5 then
@@ -51,8 +51,8 @@ else
 a=0
 end
 end
-if a==4 and present[j]then
-return x+4
+if a==4 and present[k]then
+return y+4
 end
 return nil
 end
@@ -63,7 +63,7 @@ end
 
 local function d(counts,needed,one,two)
 local a={}
-for b=j,p,-1 do
+for b=k,p,-1 do
 if counts[b]and b~=one and b~=two then
 a[#a+1]=b
 if#a==needed then
@@ -74,81 +74,81 @@ end
 return a
 end
 
-local function K(cards,suit)
+local function L(cards,suit)
 local b={}
 for a=1,#cards do
-if n.suit(cards[a])==suit then
-b[n.rank(cards[a])]=1
+if i.suit(cards[a])==suit then
+b[i.rank(cards[a])]=1
 end
 end
 local c=v(b)
-if c==j then
-return g(H)
+if c==k then
+return g(I)
 end
 if c then
 return g(s,c)
 end
 local a=d(b,5)
-return g(E,a[1],a[2],a[3],a[4],a[5])
+return g(F,a[1],a[2],a[3],a[4],a[5])
 end
 
 function f.value(cards)
 local a,q={},{0,0,0,0}
 for b=1,#cards do
-local c,e=n.rank(cards[b]),n.suit(cards[b])
+local c,e=i.rank(cards[b]),i.suit(cards[b])
 a[c]=(a[c]or 0)+1
 q[e]=q[e]+1
 end
 local e=nil
-for b=1,y do
+for b=1,z do
 if q[b]>=5 then
-e=K(cards,b)
+e=L(cards,b)
 end
 end
 if e and e>=g(s)then
 return e
 end
-local k,c,o,b,l=nil,nil,nil,nil,nil
-for i=j,p,-1 do
-local m=a[i]
-if m==4 then
-k=k or i
-elseif m==3 and not c then
-c=i
-elseif m==3 then
-o=o or i
-elseif m==2 and not b then
-b=i
-elseif m==2 then
-l=l or i
+local l,c,o,b,m=nil,nil,nil,nil,nil
+for j=k,p,-1 do
+local n=a[j]
+if n==4 then
+l=l or j
+elseif n==3 and not c then
+c=j
+elseif n==3 then
+o=o or j
+elseif n==2 and not b then
+b=j
+elseif n==2 then
+m=m or j
 end
 end
-if k then
-return g(G,k,d(a,1,k)[1])
+if l then
+return g(H,l,d(a,1,l)[1])
 end
 if c and(o or b)then
-return g(F,c,math.max(o or 0,b or 0))
+return g(G,c,math.max(o or 0,b or 0))
 end
 if e then
 return e
 end
-local m=v(a)
-if m then
-return g(D,m)
+local n=v(a)
+if n then
+return g(E,n)
 end
 if c then
-local i=d(a,2,c)
-return g(C,c,i[1],i[2])
+local j=d(a,2,c)
+return g(D,c,j[1],j[2])
 end
-if l then
-return g(B,b,l,d(a,1,b,l)[1])
+if m then
+return g(C,b,m,d(a,1,b,m)[1])
 end
 if b then
-local i=d(a,3,b)
-return g(A,b,i[1],i[2],i[3])
+local j=d(a,3,b)
+return g(B,b,j[1],j[2],j[3])
 end
-local i=d(a,5)
-return g(z,i[1],i[2],i[3],i[4],i[5])
+local j=d(a,5)
+return g(A,j[1],j[2],j[3],j[4],j[5])
 end
 
 function f.class(value)
@@ -166,17 +166,17 @@ end
 function f.bestCards(cards)
 local e=f.value(cards)
 for b=1,#cards-1 do
-for i=b+1,#cards do
+for j=b+1,#cards do
 local a={}
-for c,k in ipairs(cards)do
-if c~=b and c~=i then
-a[#a+1]=k
+for c,l in ipairs(cards)do
+if c~=b and c~=j then
+a[#a+1]=l
 end
 end
 if f.value(a)==e then
 local c={}
-for l,k in ipairs(a)do
-c[k]=true
+for m,l in ipairs(a)do
+c[l]=true
 end
 return c
 end
@@ -240,11 +240,11 @@ return not state.folded[seat]
 end
 
 function f.smallBlind(state)
-local a=math.floor((state.hand-1)/I)+1
+local a=math.floor((state.hand-1)/J)+1
 return u[math.min(a,#u)]
 end
 
-local function k(state,seat,amount)
+local function l(state,seat,amount)
 local a=math.min(amount,state.stacks[seat])
 state.stacks[seat]=state.stacks[seat]-a
 state.bets[seat]=state.bets[seat]+a
@@ -275,7 +275,7 @@ end
 return math.min(state.current+state.raise,a),a
 end
 
-local function m(state,from)
+local function n(state,from)
 if c(state,function(seat)return not state.folded[seat]end)==1 then
 state.turn=nil
 state.phase=f.PHASE_DONE
@@ -312,17 +312,17 @@ state.paid[e]=0
 state.folded[e]=not a(e)
 state.acted[e]=false
 end
-local i=b(state,state.dealer,a)
+local j=b(state,state.dealer,a)
 if c(state,a)==2 then
-i=state.dealer
+j=state.dealer
 end
-local l=b(state,i,a)
+local m=b(state,j,a)
 local e=f.smallBlind(state)
-k(state,i,e)
-k(state,l,e*2)
+l(state,j,e)
+l(state,m,e*2)
 state.current=e*2
 state.raise=e*2
-m(state,l)
+n(state,m)
 end
 
 function f.legal(state,action)
@@ -342,9 +342,9 @@ state.ply=state.ply+1
 if action.kind==f.FOLD then
 state.folded[a]=true
 elseif action.kind==f.CALL then
-k(state,a,f.toCall(state,a))
+l(state,a,f.toCall(state,a))
 else
-k(state,a,action.n-state.bets[a])
+l(state,a,action.n-state.bets[a])
 state.raise=math.max(state.raise,action.n-state.current)
 state.current=action.n
 for e=1,state.players do
@@ -352,14 +352,39 @@ state.acted[e]=false
 end
 end
 state.acted[a]=true
-m(state,a)
+n(state,a)
 end
 
 function f.streetSize(state)
 if#state.board==0 then
-return J
+return K
 end
 return 1
+end
+
+local function o(state)
+local a={}
+for j,e in ipairs(state.board)do
+a[e]=true
+end
+for m,e in pairs(state.cards)do
+for q,j in ipairs(e)do
+a[j]=true
+end
+end
+return a
+end
+
+function f.canLay(state,cards)
+return#cards==f.streetSize(state)and i.fresh(cards,o(state))
+end
+
+function f.canShow(state,seat,cards)
+local a=state.cards[seat]
+if a then
+return cards[1]==a[1]and cards[2]==a[2]
+end
+return i.fresh(cards,o(state))
 end
 
 function f.street(state,cards)
@@ -372,68 +397,68 @@ state.acted[a]=false
 end
 state.current=0
 state.raise=f.smallBlind(state)*2
-m(state,state.dealer)
+n(state,state.dealer)
 end
 
-local function o(state)
-local e,a,i=0,0,nil
-for q=1,state.players do
-local l=state.paid[q]
-if l>e then
-e,a,i=l,e,q
-elseif l>a then
-a=l
+local function q(state)
+local e,a,j=0,0,nil
+for w=1,state.players do
+local m=state.paid[w]
+if m>e then
+e,a,j=m,e,w
+elseif m>a then
+a=m
 end
 end
-if i and e>a then
-state.paid[i]=a
-state.stacks[i]=state.stacks[i]+e-a
+if j and e>a then
+state.paid[j]=a
+state.stacks[j]=state.stacks[j]+e-a
 end
 end
 
-local function q(left,level)
+local function w(left,level)
 local a=0
-for l,e in ipairs(left)do
-local i=math.min(e,level)
-left[l]=e-i
-a=a+i
+for m,e in ipairs(left)do
+local j=math.min(e,level)
+left[m]=e-j
+a=a+j
 end
 return a
 end
 
-local function L(state,amount,winning,count,wins)
-local l=math.floor(amount/f.UNIT)
-local w=math.floor(l/count)
-local e=l-w*count
+local function M(state,amount,winning,count,wins)
+local m=math.floor(amount/f.UNIT)
+local x=math.floor(m/count)
+local e=m-x*count
 local a=state.dealer
-for M=1,count do
+for N=1,count do
 a=b(state,a,function(other)return winning[other]end)
-local i=w
+local j=x
 if e>0 then
-i=i+1
+j=j+1
 e=e-1
 end
-wins[a]=(wins[a]or 0)+i*f.UNIT
+wins[a]=(wins[a]or 0)+j*f.UNIT
 end
 end
 
-local function M(state,left,values)
-local i,l,e=-1,{},0
+local function N(state,left,values)
+local j,m,e=-1,{},0
 for a=1,state.players do
 if left[a]>0 and not state.folded[a]then
-if values[a]>i then
-i,l,e=values[a],{},0
+if values[a]>j then
+j,m,e=values[a],{},0
 end
-if values[a]==i then
-l[a]=true
+if values[a]==j then
+m[a]=true
 e=e+1
 end
 end
 end
-return l,e
+return m,e
 end
 
-local function l(state,left)
+local function m(state,left)
 local a=nil
 for e=1,state.players do
 if left[e]>0 and not state.folded[e]and(a==nil or left[e]<a)then
@@ -443,69 +468,69 @@ end
 return a
 end
 
-local function N(state,values)
-local i,a={},{}
+local function O(state,values)
+local j,a={},{}
 for e=1,state.players do
 a[e]=state.paid[e]
 end
-local e=l(state,a)
-local w=0
+local e=m(state,a)
+local x=0
 while e do
-local O,P=M(state,a,values)
-local Q=q(a,e)
-e=l(state,a)
+local P,Q=N(state,a,values)
+local R=w(a,e)
+e=m(state,a)
 if e==nil then
-w=q(a,f.CHIPS*f.MOST_PLAYERS)
+x=w(a,f.CHIPS*f.MOST_PLAYERS)
 end
-L(state,Q+w,O,P,i)
+M(state,R+x,P,Q,j)
 end
-return i
+return j
 end
 
-local function w(state,wins)
+local function x(state,wins)
 state.wins=wins
-local e,i=0,nil
+local e,j=0,nil
 for a=1,state.players do
 state.stacks[a]=state.stacks[a]+(wins[a]or 0)
 state.bets[a]=0
 if state.stacks[a]>0 then
 e=e+1
-i=a
+j=a
 end
 end
 if e==1 then
-state.winner=i
+state.winner=j
 end
 end
 
 function f.payLast(state)
-o(state)
+q(state)
 local a=b(state,state.dealer,function(seat)return not state.folded[seat]end)
-w(state,{[a]=f.pot(state)})
+x(state,{[a]=f.pot(state)})
 end
 
 function f.show(state)
-o(state)
+q(state)
 local e={}
 for a=1,state.players do
 if not state.folded[a]then
-local i={state.cards[a][1],state.cards[a][2]}
-for P,O in ipairs(state.board)do
-i[#i+1]=O
+local j={state.cards[a][1],state.cards[a][2]}
+for Q,P in ipairs(state.board)do
+j[#j+1]=P
 end
-e[a]=f.value(i)
+e[a]=f.value(j)
 end
 end
 state.values=e
 state.phase=f.PHASE_DONE
-w(state,N(state,e))
+x(state,O(state,e))
 end
 
 function f.topWinner(state)
 local a=nil
 for e=1,state.players do
-local i=state.wins[e]or 0
-if i>0 and(a==nil or i>state.wins[a])then
+local j=state.wins[e]or 0
+if j>0 and(a==nil or j>state.wins[a])then
 a=e
 end
 end

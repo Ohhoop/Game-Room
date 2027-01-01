@@ -1,0 +1,75 @@
+[img]https://ohhoop.github.io/Game-Room/i/title.png[/img]
+
+Дощовий день? Немає світла? По телевізору нічого? [b]Відкривайте коробку![/b]
+Зустрічайте [b]Game Room[/b], дев'ять настільних ігор на одному картриджі для вашого [b]SpiffBoy[/b]!
+Потопіть флот! Поставте мат королю! Захопіть округ! Утечіть від закону!
+Нічого губити. Нічого перекидати. [i]Ну, майже.[/i]
+Придбайте свій вже сьогодні! [i]SpiffBoy продається окремо.[/i]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-classics.png[/img]
+[b]Морський бій[/b]
+П'ять кораблів сховано на морі десять на десять клітинок. Знайдіть і потопіть чужий флот першими.
+
+[b]4 в ряд[/b]
+Кидайте фішки в сім колонок. Перемагає перший ряд із чотирьох.
+
+[b]Шахи[/b]
+Класика, бліц або Chess 960, а ще 16 задач на мат і 12 уроків для новачків.
+
+[b]Шашки[/b]
+Міжнародні правила на дошці десять на десять клітинок, по двадцять шашок у кожної сторони.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-classics.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-knox-county.png[/img]
+[b]Захоплення[/b]
+Дванадцять міст округу Нокс, які беруть солдатами й кубиками, від Louisville до March Ridge.
+
+[b]Утікач[/b]
+Один гравець ховається на дорогах, інший веде три поліцейські машини. Утікач має дванадцять ходів, щоб утекти.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-knox-county.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-game-night.png[/img]
+[b]Крокінол[/b]
+Клацайте фішками в бік центральної лунки, вона дає 20 очок. Перемагає перший, хто набере 100.
+
+[b]Покер[/b]
+Техаський холдем для двох, трьох або чотирьох гравців.
+
+[b]Крибедж[/b]
+Карткова гра, де очки рахують на дошці з кілочками. Перемагає перший, хто набере 121.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-game-night.png[/img]
+
+Сміливо пропонуйте нові ігри!
+
+[img]https://ohhoop.github.io/Game-Room/i/header-bring-a-friend.png[/img]
+[b]Покличте друга![/b]
+Зіграйте проти консолі, передайте її через стіл або підключіть лінк-кабель.
+
+[img]https://ohhoop.github.io/Game-Room/i/shot-bring-a-friend.png[/img]
+
+[img]https://ohhoop.github.io/Game-Room/i/header-faq.png[/img]
+Q: Що потрібно, щоб грати?
+A: SpiffBoy. Game Room - це картридж для нього.
+
+Q: Де знайти картридж?
+A: Десь там, де полюбляють ховатися картриджі SpiffBoy.
+
+Q: Чи працює в мультиплеєрі?
+A: Так, і двоє гравців можуть зустрітися через лінк-кабель.
+
+Q: Чи є переклад?
+A: Усіма мовами, які підтримує гра.
+
+Q: Чи безпечно додавати або видаляти мод посеред збереження?
+A: Так. Якщо ви його видалите, то втратите картридж і його збереження.
+
+Не соромтеся ділитися відгуками, повідомленнями про помилки та ідеями в коментарях, я читаю все.
+
+Game Room © 2026 Ohhoop. Усі права захищено. Зроблено за допомогою [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220785]SpiffBoy SDK[/url].
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364][img]https://ohhoop.github.io/SpiffBoy/i/showcase.gif[/img][/url]
+Потрібно: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825220364]SpiffBoy[/url]
+Mod ID: GameRoom
